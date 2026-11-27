@@ -1,0 +1,37 @@
+{
+  "sourceCommit": "c5aedcddffa9771e5a9f52a8287544da1f21d268",
+  "version": "82303651-76f0-4f58-9163-878ef2221da8",
+  "checks": [
+    {
+      "width": 320,
+      "theme": "light",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "pass": true
+    }
+  ],
+  "retentionChecks": "7200 grammar bank projections; 610 active cards; 90 rebuses; 8094 WZ projections; tongue settings and navigation over HTTP; all passed"
+}
