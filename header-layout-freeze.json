@@ -21,7 +21,7 @@
     "index.html": "dd6b9a03807245a71df735866007998b917153e6976f485a4d28a534f7ed7a49",
     "taalroute-menu/appearance.js": "7b45b09d5f4ed7ae637437588a9b33d6e633136f316fdc8e00ba577f00a7ce95",
     "taalroute-menu/menu-controls.js": "b01fcf4ad586e68b024e075bfb4d1508bb1aba1dd54b9ce6899599d8e39e867d",
-    "taalroute-menu/menu-controls.css": "67faf729f4f0b843fd62afc8d9dd0f0ab196c2a74d8cc38c85c4a57584568359",
+    "taalroute-menu/menu-controls.css": "1381a328f022b4d7ae151f0653dc52c469264fd31c1646a46e61aee4da00e7d2",
     "dist/taalroute-menu/appearance.js": "7b45b09d5f4ed7ae637437588a9b33d6e633136f316fdc8e00ba577f00a7ce95",
     "dist/taalroute-menu/menu-controls.js": "b01fcf4ad586e68b024e075bfb4d1508bb1aba1dd54b9ce6899599d8e39e867d",
     "dist/taalroute-menu/menu-controls.css": "401065595592d84ff8bacf79a98a9f972040fb6810910eb8989837091d25b918",
@@ -137,6 +137,10 @@
   "menuReview20261127": {
     "record": "docs/menu-review-20261127/approval.json",
     "source": "279aa300123783b5781fc0f850d297a3f6a7289b",
+    "layoutUnchanged": true
+  },
+  "betaOptical20261128": {
+    "record": "docs/beta-optical-20261128/approval.json",
     "layoutUnchanged": true
   }
 }

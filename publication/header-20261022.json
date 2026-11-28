@@ -18,7 +18,7 @@
     "overstap-actief.html": "fa881b8c8d4d8f0fcc0c622989e44b704679b4cf98613a7a89e3a6ecf9a6bdff",
     "overstap-actief.js": "0d98139fbea4cc90d1b2534356836be4cb8d53f13f307d46ee4b16fbfee9eb6a",
     "package.json": "8e7fef4fb9c5912c34d75c83447b80d175f8394e1ea1dd2494fd7d84c30ebb58",
-    "publication-freeze.json": "bf08e139f114c5d7597fd72fa3e5d01747a7a3ca040c2df3ee64c9baf8f5f5f0",
+    "publication-freeze.json": "6c7e37029becb0e4a7d779e775143512a25ded718f0c24aef786ac60744679ec",
     "publication/MIGRATIE-ACTIEF-20261020.md": "1d93dc2a75ab6a49af8482a4a91a3a30c7f6abc0573d282b01b91383b53b6de8",
     "publication/freeze-20261016.json": "baac5fdb4dcbf5b6205e3fd978f1521a4b4cb8a20ee4412631c940b8176042ef",
     "scripts/build.cjs": "54651914ce63733e293750bf1b9e74f569bc2062c5abb329cbe96eecaceede10",
@@ -41,11 +41,11 @@
     "taalroute-menu/zinnen.svg": "e73cb98cc177a0f2d16a957ff697e40fb65e382c327cbe0b51a6dc2c23bf8a9c",
     "publication/HDR001-20261022.md": "b46702d42be128bd888a8e3da01f1f0a49b8db88626b5c751a3cffd41b608008",
     "HEADER-AFSPRAAK.md": "bc7751d49b7e823744a2e2eda364abfacbd18df5c985b8e4c47dd379884e05e8",
-    "header-layout-freeze.json": "74191641a8a76fff56e8393b8611a48787ea2a7300ccaf816dd4d0f48fea6800",
+    "header-layout-freeze.json": "e945c7a0bdab71a2781c796e91920dc86a199e7179f60458dcea693242c0c7d0",
     "taalroute-menu/studio.svg": "56a167248fb18e934b74be11e1481bfc25148e3867530eae6beddef679d872c3",
     "taalroute-menu/appearance.js": "7b45b09d5f4ed7ae637437588a9b33d6e633136f316fdc8e00ba577f00a7ce95",
     "taalroute-menu/menu-controls.js": "b01fcf4ad586e68b024e075bfb4d1508bb1aba1dd54b9ce6899599d8e39e867d",
-    "taalroute-menu/menu-controls.css": "67faf729f4f0b843fd62afc8d9dd0f0ab196c2a74d8cc38c85c4a57584568359",
+    "taalroute-menu/menu-controls.css": "1381a328f022b4d7ae151f0653dc52c469264fd31c1646a46e61aee4da00e7d2",
     "MENU-AFWERKING-20261024.md": "bc75d03159e5d77517299405b59442f48e12906a07babeccd339ce735487f917",
     "MENU-OPSCHONING-20261024.md": "66493421e6bd9136fee990d2e3079bd4221b69356591d7d15210c491663c0e3b",
     "MENU-OPSCHONING-PUBLICATIE-20261024.json": "84ec28e4ec1fd12aaaea09f3ccf3401f75b1a2e48befc27e3a3f02078c78a08d",
@@ -398,5 +398,10 @@
     "request": "Nico vraagt een complete review, herstel en publicatie van het main menu: Boekenkast en Luisteren overal, het actuele Klink-logo, correcte logo’s en kleuren in licht en donker. Bestaande indeling, inhoud en functies behouden; Missies en Op Pad alleen docentmenu. Nico, 28 november: BETA-tekst precies midden in het label op alle websites.",
     "record": "docs/menu-review-20261127/approval.json",
     "restoreFreezeAfterPublication": true
+  },
+  "betaOptical20261128": {
+    "request": "Ja, pas die correctie overal toe, ook bij Actief en Spreektijd. Alleen de BETA-tekst 1 pixel lager, verder niets veranderen. Controleer licht en donker op mobiel en desktop, zet het online en zet het daarna weer vast.",
+    "record": "docs/beta-optical-20261128/approval.json",
+    "scope": "Only existing BETA text moves down 1 CSS pixel; badge position, size, colors, header layout and all app functions unchanged."
   }
 }
