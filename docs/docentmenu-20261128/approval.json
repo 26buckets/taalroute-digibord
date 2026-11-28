@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-28",
+  "scope": "Docentenhandleiding en Docentgedeelte naast elkaar in hamburger; Studio blijft in linker appmenu",
+  "authorization": "Prima, bouw dit voor alle onderdelen. Ja, alle onderdelen die er zijn",
+  "exceptions": {
+    "boekenkast": "Voorlopig alleen Docentenhandleiding tonen",
+    "luisteren": "Voorlopig alleen Docentenhandleiding tonen"
+  },
+  "source": "4dbe1c2c070c1443d4029efff40e47b1f85b31d4",
+  "publicationAuthorized": true,
+  "before": {
+    "taalroute-menu/header-controls.js": "871c3f235d1e1865c44ad165fe2aefd96d4e19a66563c54632b9d8c8483d21b3",
+    "taalroute-menu/menu-controls.css": "1381a328f022b4d7ae151f0653dc52c469264fd31c1646a46e61aee4da00e7d2",
+    "taalroute-menu/menu-controls.js": "b01fcf4ad586e68b024e075bfb4d1508bb1aba1dd54b9ce6899599d8e39e867d"
+  },
+  "files": {
+    "taalroute-menu/header-controls.js": "d6bfebc880ad1aae194f3aa4267533cd8ba56c97e7b9447be421f5b49def7bbf",
+    "taalroute-menu/menu-controls.css": "7b39a3c284a44c59d586a946a431ef78b70477a764bcc8b227c92b7246fd19f8",
+    "taalroute-menu/menu-controls.js": "22b78afd62fe5aa9d7284ea47856c926e1a44d0d9f4fd331788155506793aa5b"
+  },
+  "publicationRequest": "Ja, zet het menu nu overal online, ook bij de vastgezette onderdelen, en zet het daarna weer vast. Geef daarna duidelijk aan welke docentomgevingen nog gebouwd of aangevuld moeten worden.",
+  "approvedBy": "Nico",
+  "restoreFreezeAfterPublication": true
+}
