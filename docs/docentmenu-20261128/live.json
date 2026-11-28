@@ -1,0 +1,98 @@
+{
+  "sourceCommit": "02ccd09b8b424e400b1eaf46bf75b6394ab71c1d",
+  "version": "99743b11-a685-4971-b4a1-4532003a6b0c",
+  "checks": [
+    {
+      "app": "actief",
+      "width": 320,
+      "theme": "light",
+      "pass": true,
+      "errors": [],
+      "geometry": {
+        "first": true,
+        "sameRow": true,
+        "overlap": false,
+        "width": 270,
+        "overflow": false,
+        "panelOverflow": false
+      }
+    },
+    {
+      "app": "actief",
+      "width": 320,
+      "theme": "dark",
+      "pass": true,
+      "errors": [],
+      "geometry": {
+        "first": true,
+        "sameRow": true,
+        "overlap": false,
+        "width": 270,
+        "overflow": false,
+        "panelOverflow": false
+      }
+    },
+    {
+      "app": "actief",
+      "width": 390,
+      "theme": "light",
+      "pass": true,
+      "errors": [],
+      "geometry": {
+        "first": true,
+        "sameRow": true,
+        "overlap": false,
+        "width": 270,
+        "overflow": false,
+        "panelOverflow": false
+      }
+    },
+    {
+      "app": "actief",
+      "width": 390,
+      "theme": "dark",
+      "pass": true,
+      "errors": [],
+      "geometry": {
+        "first": true,
+        "sameRow": true,
+        "overlap": false,
+        "width": 270,
+        "overflow": false,
+        "panelOverflow": false
+      }
+    },
+    {
+      "app": "actief",
+      "width": 1440,
+      "theme": "light",
+      "pass": true,
+      "errors": [],
+      "geometry": {
+        "first": true,
+        "sameRow": true,
+        "overlap": false,
+        "width": 318,
+        "overflow": false,
+        "panelOverflow": false
+      }
+    },
+    {
+      "app": "actief",
+      "width": 1440,
+      "theme": "dark",
+      "pass": true,
+      "errors": [],
+      "geometry": {
+        "first": true,
+        "sameRow": true,
+        "overlap": false,
+        "width": 318,
+        "overflow": false,
+        "panelOverflow": false
+      }
+    }
+  ],
+  "frozen": true,
+  "scope": "Approved teacher menu only; header arrangement, content, media and existing actions preserved"
+}
