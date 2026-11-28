@@ -1,0 +1,45 @@
+{
+  "sourceCommit": "90d1cc1d1d2e105777d90e882745c45f6a16371a",
+  "version": "a397130d-ed99-48f5-9c83-632de30e5060",
+  "checks": [
+    {
+      "width": 320,
+      "theme": "light",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "pass": true
+    }
+  ],
+  "frozen": true,
+  "scope": "Only BETA text 1px lower",
+  "functionChecks": [
+    "banks browser 1200 cards",
+    "smoke 7200 grammar renders and activity preservation",
+    "tongue HTTP pass 240 cards, two tempos, settings and storage",
+    "P0 browser 610 active cards four viewports",
+    "90 rebuses three viewports"
+  ]
+}
