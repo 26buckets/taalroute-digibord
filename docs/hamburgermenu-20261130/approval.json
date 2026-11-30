@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-30",
+  "source": "34c9074cf91e79dd5b1b6b99b66c1c7d732f0ff7",
+  "approvedBy": "Nico",
+  "authorization": "zorg dat het hamburgermenu ook gelijk is voor alle onderdelen van de taalroute",
+  "scope": "Alleen uniforme hamburgerbreedte, kleuren, tekstlinks, rijopmaak en drie kleuricoontjes direct na docentknoppen; headerindeling, inhoud en functies blijven behouden",
+  "publicationAuthorized": true,
+  "before": {
+    "taalroute-menu/header-controls.js": "d6bfebc880ad1aae194f3aa4267533cd8ba56c97e7b9447be421f5b49def7bbf",
+    "taalroute-menu/menu-controls.css": "7b39a3c284a44c59d586a946a431ef78b70477a764bcc8b227c92b7246fd19f8",
+    "taalroute-menu/menu-controls.js": "22b78afd62fe5aa9d7284ea47856c926e1a44d0d9f4fd331788155506793aa5b"
+  },
+  "files": {
+    "taalroute-menu/header-controls.js": "8b893881989d4b540c385d2987795c37e61b87266eff1246f6b4bd2c720a1a5b",
+    "taalroute-menu/menu-controls.css": "29548e0911f49513a3ac10eec4a56cd8d306037d8cbdcf057f0f099f47d6a050",
+    "taalroute-menu/menu-controls.js": "e6abb0abf74cd1e4a50d2d15f3106464049cfe7b2c40bf9becb5cba474a0ac80"
+  },
+  "publicationRequest": "Ja, zet het menu nu overal online, ook bij de vastgezette onderdelen, en zet het daarna weer vast.",
+  "continuingRequest": "zorg dat het hamburgermenu ook gelijk is voor alle onderdelen van de taalroute",
+  "restoreFreezeAfterPublication": true
+}

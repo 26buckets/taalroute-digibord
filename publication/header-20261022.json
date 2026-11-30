@@ -18,7 +18,7 @@
     "overstap-actief.html": "fa881b8c8d4d8f0fcc0c622989e44b704679b4cf98613a7a89e3a6ecf9a6bdff",
     "overstap-actief.js": "0d98139fbea4cc90d1b2534356836be4cb8d53f13f307d46ee4b16fbfee9eb6a",
     "package.json": "8e7fef4fb9c5912c34d75c83447b80d175f8394e1ea1dd2494fd7d84c30ebb58",
-    "publication-freeze.json": "5f20c69147c5fe1d600353f93b774b14d759a9513da1947638490f7e4f424aca",
+    "publication-freeze.json": "6f0bbe2fb49d71441eaa18159b44649f810ad5fbed40d5306840ea735e5abd77",
     "publication/MIGRATIE-ACTIEF-20261020.md": "1d93dc2a75ab6a49af8482a4a91a3a30c7f6abc0573d282b01b91383b53b6de8",
     "publication/freeze-20261016.json": "baac5fdb4dcbf5b6205e3fd978f1521a4b4cb8a20ee4412631c940b8176042ef",
     "scripts/build.cjs": "54651914ce63733e293750bf1b9e74f569bc2062c5abb329cbe96eecaceede10",
@@ -36,16 +36,16 @@
     "wrangler.jsonc": "9e345050ad42b7ad133072c97b337c46128381c7e2d3ae7fae07c62f8f3ee0b6",
     "zinnenbouwer.html": "490a1f28608e0e4b750cb6f16177287d36893ac2a7118b83becf496e43913161",
     "taalroute-menu/header-controls.css": "c0c8aeff602520ab657ae32100f18a65e6cacc3e47d2bb83c81cd67b130bf7e8",
-    "taalroute-menu/header-controls.js": "d6bfebc880ad1aae194f3aa4267533cd8ba56c97e7b9447be421f5b49def7bbf",
+    "taalroute-menu/header-controls.js": "8b893881989d4b540c385d2987795c37e61b87266eff1246f6b4bd2c720a1a5b",
     "taalroute-menu/menu.js": "4840e3f63dac33dd5ea5eeb091ff250775c821b9a8137586fa48805bf3749299",
     "taalroute-menu/zinnen.svg": "e73cb98cc177a0f2d16a957ff697e40fb65e382c327cbe0b51a6dc2c23bf8a9c",
     "publication/HDR001-20261022.md": "b46702d42be128bd888a8e3da01f1f0a49b8db88626b5c751a3cffd41b608008",
     "HEADER-AFSPRAAK.md": "bc7751d49b7e823744a2e2eda364abfacbd18df5c985b8e4c47dd379884e05e8",
-    "header-layout-freeze.json": "ea636d02405a7d572273c30e72d4da68d95a89be5b0b6ba19c92dcacf60d7bbb",
+    "header-layout-freeze.json": "5928a7ed1fc0c66cb581780b52a540694bd7f008ba2274f29b8fe857ef644474",
     "taalroute-menu/studio.svg": "56a167248fb18e934b74be11e1481bfc25148e3867530eae6beddef679d872c3",
     "taalroute-menu/appearance.js": "7b45b09d5f4ed7ae637437588a9b33d6e633136f316fdc8e00ba577f00a7ce95",
-    "taalroute-menu/menu-controls.js": "22b78afd62fe5aa9d7284ea47856c926e1a44d0d9f4fd331788155506793aa5b",
-    "taalroute-menu/menu-controls.css": "7b39a3c284a44c59d586a946a431ef78b70477a764bcc8b227c92b7246fd19f8",
+    "taalroute-menu/menu-controls.js": "e6abb0abf74cd1e4a50d2d15f3106464049cfe7b2c40bf9becb5cba474a0ac80",
+    "taalroute-menu/menu-controls.css": "29548e0911f49513a3ac10eec4a56cd8d306037d8cbdcf057f0f099f47d6a050",
     "MENU-AFWERKING-20261024.md": "bc75d03159e5d77517299405b59442f48e12906a07babeccd339ce735487f917",
     "MENU-OPSCHONING-20261024.md": "66493421e6bd9136fee990d2e3079bd4221b69356591d7d15210c491663c0e3b",
     "MENU-OPSCHONING-PUBLICATIE-20261024.json": "84ec28e4ec1fd12aaaea09f3ccf3401f75b1a2e48befc27e3a3f02078c78a08d",
@@ -407,5 +407,9 @@
   "docentMenu20261128": {
     "request": "Ja, zet het menu nu overal online, ook bij de vastgezette onderdelen, en zet het daarna weer vast. Geef daarna duidelijk aan welke docentomgevingen nog gebouwd of aangevuld moeten worden.",
     "record": "docs/docentmenu-20261128/approval.json"
+  },
+  "hamburger20261130": {
+    "record": "docs/hamburgermenu-20261130/approval.json",
+    "request": "zorg dat het hamburgermenu ook gelijk is voor alle onderdelen van de taalroute"
   }
 }

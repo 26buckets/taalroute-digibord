@@ -93,14 +93,14 @@
         return section;
       }
       displayGroup=group('display','Weergave en instellingen');extraGroup=group('extra','Collectie en meer');
-      for(const [target,selectors] of [[displayGroup,'.tr-menu-appearance,#settingsBtn'],[extraGroup,'[data-main="mycollection"],#curriculumContext,[data-share-app-trigger]']]){
+      for(const [target,selectors] of [[displayGroup,'#settingsBtn'],[extraGroup,'[data-main="mycollection"],#curriculumContext,[data-share-app-trigger]']]){
         for(const action of panel.querySelectorAll(selectors))if(action.parentElement!==target)target.append(action);
       }
       if(compact.matches&&screen.parentElement!==displayGroup)displayGroup.append(screen);
     }
     const actions=[material,help,...(displayGroup&&compact.matches?[]:[screen])].filter(Boolean);
     if(compact.matches){
-      let anchor=[...panel.children].find(e=>!actions.includes(e)&&!e.classList.contains('tr-teacher-shortcuts')&&e!==navigation&&!(header.id==='appHeader'&&(e===center||e.hasAttribute('data-menu-resume'))))||null;
+      let anchor=[...panel.children].find(e=>!actions.includes(e)&&!e.matches('.tr-teacher-shortcuts,.tr-menu-appearance')&&e!==navigation&&!(header.id==='appHeader'&&(e===center||e.hasAttribute('data-menu-resume'))))||null;
       for(const action of [...actions].reverse()){if(action.nextSibling!==anchor||action.parentElement!==panel)panel.insertBefore(action,anchor);anchor=action;}
       if(narrow.matches&&navigation&&navigation.nextSibling!==anchor)panel.insertBefore(navigation,anchor);
     }else{
@@ -108,7 +108,7 @@
       for(const action of [...actions].reverse()){if(action.nextSibling!==anchor||action.parentElement!==row)row.insertBefore(action,anchor);anchor=action;}
     }
     if(header.id==='appHeader'&&center?.parentElement===panel){
-      const shortcuts=panel.querySelector('.tr-teacher-shortcuts');
+      const shortcuts=panel.querySelector('.tr-menu-appearance')||panel.querySelector('.tr-teacher-shortcuts');
       if(shortcuts){if(shortcuts.nextElementSibling!==center)shortcuts.after(center);}else if(panel.firstElementChild!==center)panel.prepend(center);
       const resume=panel.querySelector('[data-menu-resume]');if(resume&&center.nextElementSibling!==resume)center.after(resume);
     }
