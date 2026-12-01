@@ -6,7 +6,7 @@
   "instruction": "HEADER-AFSPRAAK.md",
   "files": {
     "taalroute-menu/header-controls.css": "c0c8aeff602520ab657ae32100f18a65e6cacc3e47d2bb83c81cd67b130bf7e8",
-    "taalroute-menu/header-controls.js": "8b893881989d4b540c385d2987795c37e61b87266eff1246f6b4bd2c720a1a5b",
+    "taalroute-menu/header-controls.js": "69b996103aa9b2d6544fb1d91b465178e892475e7ffed4471f0a0b33e8f5951e",
     "tests/landing-activities.cjs": "8d22d51f80d1dea8f3900636277fb62ba22d87385a75776adf84b8eb8a82b700",
     "tests/banks-v2.cjs": "43a15dcbf8549618efa061b53737989e767e5695b06af6abc5a4e37945045d07",
     "tests/content-guidance-browser.cjs": "26bef7f77c01ec6830435156461ae11a3e98aef78389850d79a2f6e9862847c2",
@@ -17,13 +17,13 @@
     "tests/tongbrekers-browser.cjs": "06ade78cdf650ad4728cb58f1ec15107e4ad4103fb4b61f4e190c241f8394455",
     "tests/header-actions.cjs": "2ff41a37604aef410e2ca2e3bd38259ed60775b7d677f3db11944ac2e8992859",
     "taalroute-menu/studio.svg": "56a167248fb18e934b74be11e1481bfc25148e3867530eae6beddef679d872c3",
-    "settings/index.html": "c1582b3059451d148adf2614b9f8f67acdeaef077c11e5f483a2f8d0869d2a28",
+    "settings/index.html": "0de6fe6e27bfcd8021d21c9acca1cf188ecad3c4e7d36b0db5c9a249ce809785",
     "index.html": "dd6b9a03807245a71df735866007998b917153e6976f485a4d28a534f7ed7a49",
     "taalroute-menu/appearance.js": "7b45b09d5f4ed7ae637437588a9b33d6e633136f316fdc8e00ba577f00a7ce95",
-    "taalroute-menu/menu-controls.js": "e6abb0abf74cd1e4a50d2d15f3106464049cfe7b2c40bf9becb5cba474a0ac80",
+    "taalroute-menu/menu-controls.js": "aabbf5fffd9acaaa1599217f2f910a474e8776a1f484750e9a00ff353d41bae6",
     "taalroute-menu/menu-controls.css": "29548e0911f49513a3ac10eec4a56cd8d306037d8cbdcf057f0f099f47d6a050",
     "dist/taalroute-menu/appearance.js": "7b45b09d5f4ed7ae637437588a9b33d6e633136f316fdc8e00ba577f00a7ce95",
-    "dist/taalroute-menu/menu-controls.js": "e6abb0abf74cd1e4a50d2d15f3106464049cfe7b2c40bf9becb5cba474a0ac80",
+    "dist/taalroute-menu/menu-controls.js": "aabbf5fffd9acaaa1599217f2f910a474e8776a1f484750e9a00ff353d41bae6",
     "dist/taalroute-menu/menu-controls.css": "29548e0911f49513a3ac10eec4a56cd8d306037d8cbdcf057f0f099f47d6a050",
     "taalroute-menu/taalroute-actief-dark.svg": "8c03ef39f7bc123a882ab51161db6dfe955860d062c09a7afbbcb6ed3a597fdf",
     "app-navigation.css": "825c4d5fe46573f51f31bd6312af738cf172ee0136daf461551d7a75d083754a",
@@ -154,5 +154,11 @@
     "request": "zorg dat het hamburgermenu ook gelijk is voor alle onderdelen van de taalroute",
     "layoutPreserved": true,
     "status": "controlled-publication"
+  },
+  "menuPerformance20261201": {
+    "request": "Ik volg je advies. Doe dat.",
+    "scope": "Nonvisual menu loading/cache optimization only; fixed layout and functions retained",
+    "published": false,
+    "review": "docs/menu-performance-20261201/review.json"
   }
 }

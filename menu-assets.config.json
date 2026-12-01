@@ -1,0 +1,21 @@
+[
+  {
+    "directory": "taalroute-menu",
+    "references": [
+      "index.html",
+      "settings/index.html"
+    ],
+    "headers": "_headers",
+    "urlPrefix": "/taalroute-menu/",
+    "names": [
+      "appearance.js",
+      "header-controls.css",
+      "header-controls.js",
+      "menu-controls.css",
+      "menu-controls.js",
+      "menu.css",
+      "menu.js",
+      "share-controls.js"
+    ]
+  }
+]

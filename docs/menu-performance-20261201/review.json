@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-01",
+  "source": "ec57e79cd89645b540b2da1965bb69429dff76fa",
+  "approvedBy": "Nico",
+  "request": "Ik volg je advies. Doe dat.",
+  "scope": "Only menu loading, cache delivery and matching release checks; no design or content changes",
+  "published": false,
+  "publicationAuthorized": true,
+  "files": {
+    "_headers": "50f77af15c940f2d314ddb24f386525ac86417c84568acd5267a230266e2f972",
+    "header-layout-freeze.json": "68a2b9669196fa0ae9efd25862fdbc5e53e97e3df338dded5b435bf1f9fd48fe",
+    "menu-assets.config.json": "98ce12223d78d407116921235b2e6a0766b4d7ee5ca05ddd9fe0e71afd7727b5",
+    "package.json": "8f46039559dfb2acba4d07a73eeb02e30232131d7117ee6368f5e6c1782b72a3",
+    "publication-freeze.json": "92e65b4ee1e9a459997a860db507739ecb7dcd77120c604a4692ed6f58c82bc6",
+    "publication/header-20261022.json": "34f74a2e4c83ed3ccaf952c6396047c418f7322ebf12cb726c78586d1e80a0c5",
+    "scripts/menu-assets.mjs": "267a6b4833ce1ed40035ab868731a8eded46ee6398801354620a5f89da4ecf0c",
+    "settings/index.html": "0de6fe6e27bfcd8021d21c9acca1cf188ecad3c4e7d36b0db5c9a249ce809785",
+    "taalroute-menu/appearance.7b45b09d5f4ed7ae.js": "7b45b09d5f4ed7ae637437588a9b33d6e633136f316fdc8e00ba577f00a7ce95",
+    "taalroute-menu/header-controls.69b996103aa9b2d6.js": "69b996103aa9b2d6544fb1d91b465178e892475e7ffed4471f0a0b33e8f5951e",
+    "taalroute-menu/header-controls.c0c8aeff602520ab.css": "c0c8aeff602520ab657ae32100f18a65e6cacc3e47d2bb83c81cd67b130bf7e8",
+    "taalroute-menu/header-controls.js": "69b996103aa9b2d6544fb1d91b465178e892475e7ffed4471f0a0b33e8f5951e",
+    "taalroute-menu/menu-assets.json": "06f0ca66cadf0f7c79fe89aafee2371b7fc44544a584931b3143f903aead77e3",
+    "taalroute-menu/menu-controls.29548e0911f49513.css": "29548e0911f49513a3ac10eec4a56cd8d306037d8cbdcf057f0f099f47d6a050",
+    "taalroute-menu/menu-controls.c436f0e1e2f0835b.js": "c436f0e1e2f0835b12cc59547add0874a96b4620af177790c34d747836cb555d",
+    "taalroute-menu/menu-controls.js": "aabbf5fffd9acaaa1599217f2f910a474e8776a1f484750e9a00ff353d41bae6",
+    "taalroute-menu/menu.3b586219f4863f56.css": "3b586219f4863f5640ec62d7bec74bbe03ea352c160a6c68cf4defc36b6caac7",
+    "taalroute-menu/menu.4840e3f63dac33dd.js": "4840e3f63dac33dd5ea5eeb091ff250775c821b9a8137586fa48805bf3749299",
+    "taalroute-menu/share-controls.15057ff2c8df707f.js": "15057ff2c8df707fbcba4de55cb0203c6c4ba239c83129294ed5911a12609399",
+    "taalroute-menu/share-controls.js": "15057ff2c8df707fbcba4de55cb0203c6c4ba239c83129294ed5911a12609399"
+  },
+  "before": {
+    "_headers": "65d0f87081b1435df9ae54ce20665c01c53f7b04aaf366a0d03db15ca8b8a74a",
+    "header-layout-freeze.json": "5928a7ed1fc0c66cb581780b52a540694bd7f008ba2274f29b8fe857ef644474",
+    "package.json": "8e7fef4fb9c5912c34d75c83447b80d175f8394e1ea1dd2494fd7d84c30ebb58",
+    "publication-freeze.json": "b8e410c2307dac17d0bc083067d47c7e45a7634deea37e7d97f774f5a3ee94d7",
+    "publication/header-20261022.json": "d81f2d7d2c5b690005ac1c0b1112439a4e93d425cf3e72b0c205a40afed13c53",
+    "settings/index.html": "c1582b3059451d148adf2614b9f8f67acdeaef077c11e5f483a2f8d0869d2a28",
+    "taalroute-menu/header-controls.js": "8b893881989d4b540c385d2987795c37e61b87266eff1246f6b4bd2c720a1a5b",
+    "taalroute-menu/menu-controls.js": "e6abb0abf74cd1e4a50d2d15f3106464049cfe7b2c40bf9becb5cba474a0ac80"
+  }
+}

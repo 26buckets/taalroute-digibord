@@ -1,0 +1,42 @@
+{
+  "appearance.js": {
+    "file": "appearance.7b45b09d5f4ed7ae.js",
+    "sha256": "7b45b09d5f4ed7ae637437588a9b33d6e633136f316fdc8e00ba577f00a7ce95",
+    "bytes": 1969
+  },
+  "header-controls.css": {
+    "file": "header-controls.c0c8aeff602520ab.css",
+    "sha256": "c0c8aeff602520ab657ae32100f18a65e6cacc3e47d2bb83c81cd67b130bf7e8",
+    "bytes": 7888
+  },
+  "header-controls.js": {
+    "file": "header-controls.69b996103aa9b2d6.js",
+    "sha256": "69b996103aa9b2d6544fb1d91b465178e892475e7ffed4471f0a0b33e8f5951e",
+    "bytes": 16439
+  },
+  "menu-controls.css": {
+    "file": "menu-controls.29548e0911f49513.css",
+    "sha256": "29548e0911f49513a3ac10eec4a56cd8d306037d8cbdcf057f0f099f47d6a050",
+    "bytes": 24427
+  },
+  "share-controls.js": {
+    "file": "share-controls.15057ff2c8df707f.js",
+    "sha256": "15057ff2c8df707fbcba4de55cb0203c6c4ba239c83129294ed5911a12609399",
+    "bytes": 9004
+  },
+  "menu-controls.js": {
+    "file": "menu-controls.c436f0e1e2f0835b.js",
+    "sha256": "c436f0e1e2f0835b12cc59547add0874a96b4620af177790c34d747836cb555d",
+    "bytes": 9296
+  },
+  "menu.css": {
+    "file": "menu.3b586219f4863f56.css",
+    "sha256": "3b586219f4863f5640ec62d7bec74bbe03ea352c160a6c68cf4defc36b6caac7",
+    "bytes": 10814
+  },
+  "menu.js": {
+    "file": "menu.4840e3f63dac33dd.js",
+    "sha256": "4840e3f63dac33dd5ea5eeb091ff250775c821b9a8137586fa48805bf3749299",
+    "bytes": 1581
+  }
+}

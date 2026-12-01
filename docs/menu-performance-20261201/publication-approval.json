@@ -1,0 +1,12 @@
+{
+  "approvedBy": "Nico",
+  "date": "2026-12-01",
+  "question": "Mag ik de gecontroleerde optimalisatie ook publiceren op Actief, Spreektijd en Zinnen, uitsluitend de benodigde blokkades tijdelijk vrijgeven en ze daarna meteen opnieuw vastzetten? Hun vaste publicatieafspraken vereisen hiervoor een expliciete vrijgave. Het uiterlijk, de inhoud en de functies blijven gelijk.",
+  "answer": "Ja, publiceren en opnieuw vastzetten",
+  "apps": [
+    "actief",
+    "spreektijd",
+    "zinnen"
+  ],
+  "scope": "Only menu loading/cache optimization; preserve appearance/content/functions; restore all temporary protections immediately after publication"
+}
