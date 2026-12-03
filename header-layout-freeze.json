@@ -164,6 +164,8 @@
   "boekenkastMenu20261203": {
     "request": "Alleen Boekenkast uit het Taalroute-appmenu verwijderen. De website en directe links blijven online.",
     "record": "docs/boekenkast-menu-20261203/review.json",
-    "published": false
+    "published": true,
+    "sourceCommit": "fb9734845faaa8ae588a38ca1fc21e9edd8a2f0f",
+    "liveVersion": "8d4a6573-8f79-47a0-9909-6695e030f740"
   }
 }

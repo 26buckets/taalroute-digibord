@@ -1,0 +1,148 @@
+{
+  "sourceCommit": "fb9734845faaa8ae588a38ca1fc21e9edd8a2f0f",
+  "version": "8d4a6573-8f79-47a0-9909-6695e030f740",
+  "checks": [
+    {
+      "app": "actief",
+      "width": 320,
+      "theme": "light",
+      "live": true,
+      "pass": true,
+      "destinations": [
+        "studio",
+        "muziek",
+        "actief",
+        "digibord",
+        "spreektijd",
+        "klankstudio",
+        "missies",
+        "oppad",
+        "theaterlezen",
+        "zinnen",
+        "klink",
+        "luisteren"
+      ]
+    },
+    {
+      "app": "actief",
+      "width": 320,
+      "theme": "dark",
+      "live": true,
+      "pass": true,
+      "destinations": [
+        "studio",
+        "muziek",
+        "actief",
+        "digibord",
+        "spreektijd",
+        "klankstudio",
+        "missies",
+        "oppad",
+        "theaterlezen",
+        "zinnen",
+        "klink",
+        "luisteren"
+      ]
+    },
+    {
+      "app": "actief",
+      "width": 390,
+      "theme": "light",
+      "live": true,
+      "pass": true,
+      "destinations": [
+        "studio",
+        "muziek",
+        "actief",
+        "digibord",
+        "spreektijd",
+        "klankstudio",
+        "missies",
+        "oppad",
+        "theaterlezen",
+        "zinnen",
+        "klink",
+        "luisteren"
+      ]
+    },
+    {
+      "app": "actief",
+      "width": 390,
+      "theme": "dark",
+      "live": true,
+      "pass": true,
+      "destinations": [
+        "studio",
+        "muziek",
+        "actief",
+        "digibord",
+        "spreektijd",
+        "klankstudio",
+        "missies",
+        "oppad",
+        "theaterlezen",
+        "zinnen",
+        "klink",
+        "luisteren"
+      ]
+    },
+    {
+      "app": "actief",
+      "width": 1440,
+      "theme": "light",
+      "live": true,
+      "pass": true,
+      "destinations": [
+        "studio",
+        "muziek",
+        "actief",
+        "digibord",
+        "spreektijd",
+        "klankstudio",
+        "missies",
+        "oppad",
+        "theaterlezen",
+        "zinnen",
+        "klink",
+        "luisteren"
+      ]
+    },
+    {
+      "app": "actief",
+      "width": 1440,
+      "theme": "dark",
+      "live": true,
+      "pass": true,
+      "destinations": [
+        "studio",
+        "muziek",
+        "actief",
+        "digibord",
+        "spreektijd",
+        "klankstudio",
+        "missies",
+        "oppad",
+        "theaterlezen",
+        "zinnen",
+        "klink",
+        "luisteren"
+      ]
+    }
+  ],
+  "liveFiles": [
+    {
+      "path": "index.html",
+      "sha256": "234bb660bd2e52944b9caa0cc6a973f80fe0b4123e40d244320d5e7eb6dc01cc",
+      "bytes": 36609,
+      "match": true
+    },
+    {
+      "path": "settings/index.html",
+      "sha256": "586ddfb1a53206a67ca097dc7ecb1d27fc07bb6e12effad2efc308269d06b067",
+      "bytes": 26497,
+      "match": true
+    }
+  ],
+  "frozen": true,
+  "scope": "Only Boekenkast app-menu entry removed; website online; other content, layout, functions and storage preserved."
+}
