@@ -17,8 +17,8 @@
     "tests/tongbrekers-browser.cjs": "06ade78cdf650ad4728cb58f1ec15107e4ad4103fb4b61f4e190c241f8394455",
     "tests/header-actions.cjs": "2ff41a37604aef410e2ca2e3bd38259ed60775b7d677f3db11944ac2e8992859",
     "taalroute-menu/studio.svg": "56a167248fb18e934b74be11e1481bfc25148e3867530eae6beddef679d872c3",
-    "settings/index.html": "0de6fe6e27bfcd8021d21c9acca1cf188ecad3c4e7d36b0db5c9a249ce809785",
-    "index.html": "dd6b9a03807245a71df735866007998b917153e6976f485a4d28a534f7ed7a49",
+    "settings/index.html": "586ddfb1a53206a67ca097dc7ecb1d27fc07bb6e12effad2efc308269d06b067",
+    "index.html": "234bb660bd2e52944b9caa0cc6a973f80fe0b4123e40d244320d5e7eb6dc01cc",
     "taalroute-menu/appearance.js": "7b45b09d5f4ed7ae637437588a9b33d6e633136f316fdc8e00ba577f00a7ce95",
     "taalroute-menu/menu-controls.js": "aabbf5fffd9acaaa1599217f2f910a474e8776a1f484750e9a00ff353d41bae6",
     "taalroute-menu/menu-controls.css": "29548e0911f49513a3ac10eec4a56cd8d306037d8cbdcf057f0f099f47d6a050",
@@ -160,5 +160,10 @@
     "scope": "Nonvisual menu loading/cache optimization only; fixed layout and functions retained",
     "published": false,
     "review": "docs/menu-performance-20261201/review.json"
+  },
+  "boekenkastMenu20261203": {
+    "request": "Alleen Boekenkast uit het Taalroute-appmenu verwijderen. De website en directe links blijven online.",
+    "record": "docs/boekenkast-menu-20261203/review.json",
+    "published": false
   }
 }

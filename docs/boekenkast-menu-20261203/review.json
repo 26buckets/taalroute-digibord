@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-03",
+  "request": "Alleen Boekenkast uit het Taalroute-appmenu verwijderen. De website en directe links blijven online.",
+  "baseCommit": "f11d9c355a558530a287d0c3740cea06e3495ae1",
+  "publicationStatus": "explicitly authorized; awaiting canonical publication",
+  "files": [
+    {
+      "path": "index.html",
+      "before": "dd6b9a03807245a71df735866007998b917153e6976f485a4d28a534f7ed7a49",
+      "after": "234bb660bd2e52944b9caa0cc6a973f80fe0b4123e40d244320d5e7eb6dc01cc"
+    },
+    {
+      "path": "settings/index.html",
+      "before": "0de6fe6e27bfcd8021d21c9acca1cf188ecad3c4e7d36b0db5c9a249ce809785",
+      "after": "586ddfb1a53206a67ca097dc7ecb1d27fc07bb6e12effad2efc308269d06b067"
+    }
+  ],
+  "preserve": "All remaining destinations, header layout, functions, content, media and storage.",
+  "checks": {
+    "preview": "320, 390 and 1440 px, light and dark: 6 passed",
+    "source": "required local checks passed; central logs under outputs/boekenkast-menu-20261203",
+    "freeze": "unchanged; no publication"
+  }
+}

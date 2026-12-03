@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-03",
+  "approvedBy": "Nico",
+  "request": "Ja, haal Boekenkast ook bij Actief, Spreektijd en Zinnen uit het menu. Geef alleen daarvoor de blokkades vrij, zet het online en zet ze daarna weer vast. De Boekenkast-website blijft gewoon online.",
+  "scope": "Only remove the Boekenkast app-menu destination. Preserve all remaining layout, destinations, functions, content, media and storage. Boekenkast website stays online.",
+  "baseCommit": "f11d9c355a558530a287d0c3740cea06e3495ae1",
+  "restoreFreezeAfterPublication": true,
+  "localChecks": [
+    {
+      "app": "actief",
+      "width": 320,
+      "theme": "light",
+      "preview": true,
+      "pass": true,
+      "destinations": [
+        "studio",
+        "muziek",
+        "actief",
+        "digibord",
+        "spreektijd",
+        "klankstudio",
+        "missies",
+        "oppad",
+        "theaterlezen",
+        "zinnen",
+        "klink",
+        "luisteren"
+      ]
+    },
+    {
+      "app": "actief",
+      "width": 320,
+      "theme": "dark",
+      "preview": true,
+      "pass": true,
+      "destinations": [
+        "studio",
+        "muziek",
+        "actief",
+        "digibord",
+        "spreektijd",
+        "klankstudio",
+        "missies",
+        "oppad",
+        "theaterlezen",
+        "zinnen",
+        "klink",
+        "luisteren"
+      ]
+    },
+    {
+      "app": "actief",
+      "width": 390,
+      "theme": "light",
+      "preview": true,
+      "pass": true,
+      "destinations": [
+        "studio",
+        "muziek",
+        "actief",
+        "digibord",
+        "spreektijd",
+        "klankstudio",
+        "missies",
+        "oppad",
+        "theaterlezen",
+        "zinnen",
+        "klink",
+        "luisteren"
+      ]
+    },
+    {
+      "app": "actief",
+      "width": 390,
+      "theme": "dark",
+      "preview": true,
+      "pass": true,
+      "destinations": [
+        "studio",
+        "muziek",
+        "actief",
+        "digibord",
+        "spreektijd",
+        "klankstudio",
+        "missies",
+        "oppad",
+        "theaterlezen",
+        "zinnen",
+        "klink",
+        "luisteren"
+      ]
+    },
+    {
+      "app": "actief",
+      "width": 1440,
+      "theme": "light",
+      "preview": true,
+      "pass": true,
+      "destinations": [
+        "studio",
+        "muziek",
+        "actief",
+        "digibord",
+        "spreektijd",
+        "klankstudio",
+        "missies",
+        "oppad",
+        "theaterlezen",
+        "zinnen",
+        "klink",
+        "luisteren"
+      ]
+    },
+    {
+      "app": "actief",
+      "width": 1440,
+      "theme": "dark",
+      "preview": true,
+      "pass": true,
+      "destinations": [
+        "studio",
+        "muziek",
+        "actief",
+        "digibord",
+        "spreektijd",
+        "klankstudio",
+        "missies",
+        "oppad",
+        "theaterlezen",
+        "zinnen",
+        "klink",
+        "luisteren"
+      ]
+    }
+  ]
+}

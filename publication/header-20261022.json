@@ -12,20 +12,20 @@
     "AGENTS.md": "9831fba0db0f0d371a7d170a070f20b55a9cec45fac4a12290ee27bd1be7bbec",
     "PUBLICATIE.md": "bfa563307a6a7cd47d00a436a771b47666562e221856b50a5790b4ef8ba8cc90",
     "actief-transfer.js": "5b5536101d31965e7a4b2862b71f172db880100c3198e6469087bb4f2484b527",
-    "index.html": "dd6b9a03807245a71df735866007998b917153e6976f485a4d28a534f7ed7a49",
+    "index.html": "234bb660bd2e52944b9caa0cc6a973f80fe0b4123e40d244320d5e7eb6dc01cc",
     "lesson-storage-adapter.js": "bf165f2cc6060e7c698dad703df9caea4a02346cabd99dc4c64a472891ba955d",
     "new-activities.js": "ca9ae99b0f111eb06da21d517a47d3548206858513ef68e27c2343754f20e18e",
     "overstap-actief.html": "fa881b8c8d4d8f0fcc0c622989e44b704679b4cf98613a7a89e3a6ecf9a6bdff",
     "overstap-actief.js": "0d98139fbea4cc90d1b2534356836be4cb8d53f13f307d46ee4b16fbfee9eb6a",
     "package.json": "8f46039559dfb2acba4d07a73eeb02e30232131d7117ee6368f5e6c1782b72a3",
-    "publication-freeze.json": "38ec7cef831c5e25195c38593467c473d3c25fd0f03c79fcfcff733d13fbfb6f",
+    "publication-freeze.json": "14cc5c67e3bb5d3c421c661e9ca654857336087d7fe43155800c5c7cd21cf67e",
     "publication/MIGRATIE-ACTIEF-20261020.md": "1d93dc2a75ab6a49af8482a4a91a3a30c7f6abc0573d282b01b91383b53b6de8",
     "publication/freeze-20261016.json": "baac5fdb4dcbf5b6205e3fd978f1521a4b4cb8a20ee4412631c940b8176042ef",
     "scripts/build.cjs": "54651914ce63733e293750bf1b9e74f569bc2062c5abb329cbe96eecaceede10",
     "scripts/check-publication.cjs": "6441350e1c9393ec92d7db229ca1a8b445fd575d8f983ff080625d8f4dbbeec4",
     "scripts/publication-contract.cjs": "fb2f8825ba884402f6c7728d5e9be494e4902a2891f9d9488290a96b868ecaea",
     "settings/content-overview.js": "61aebf3dfdbad46b99266e52c62962ee7a6e47479c8bf901189f17e8ab651a3a",
-    "settings/index.html": "0de6fe6e27bfcd8021d21c9acca1cf188ecad3c4e7d36b0db5c9a249ce809785",
+    "settings/index.html": "586ddfb1a53206a67ca097dc7ecb1d27fc07bb6e12effad2efc308269d06b067",
     "settings/settings.js": "861dec82411aea222a2a7a883f5f6321490b22be8d2b74bcb525659f0878627a",
     "taalroute-menu/actief.svg": "fd1d3e9e931ebec54bc7eea11d6b0718319a413ed70c334a8f4599bf24c64e79",
     "tests/actief-transfer.cjs": "18fa9db6a56014b4a485899f77ce551f98aaadec8a33be74e9aa98eb457aee4b",
@@ -41,7 +41,7 @@
     "taalroute-menu/zinnen.svg": "e73cb98cc177a0f2d16a957ff697e40fb65e382c327cbe0b51a6dc2c23bf8a9c",
     "publication/HDR001-20261022.md": "b46702d42be128bd888a8e3da01f1f0a49b8db88626b5c751a3cffd41b608008",
     "HEADER-AFSPRAAK.md": "bc7751d49b7e823744a2e2eda364abfacbd18df5c985b8e4c47dd379884e05e8",
-    "header-layout-freeze.json": "68a2b9669196fa0ae9efd25862fdbc5e53e97e3df338dded5b435bf1f9fd48fe",
+    "header-layout-freeze.json": "ed043a56f63dd2df387f4858a84e5bec38f4e91c085f0fb471339da22455760d",
     "taalroute-menu/studio.svg": "56a167248fb18e934b74be11e1481bfc25148e3867530eae6beddef679d872c3",
     "taalroute-menu/appearance.js": "7b45b09d5f4ed7ae637437588a9b33d6e633136f316fdc8e00ba577f00a7ce95",
     "taalroute-menu/menu-controls.js": "aabbf5fffd9acaaa1599217f2f910a474e8776a1f484750e9a00ff353d41bae6",
@@ -426,5 +426,8 @@
   },
   "menuPerformance20261201": {
     "record": "docs/menu-performance-20261201/publication-approval.json"
+  },
+  "boekenkastMenu20261203": {
+    "record": "docs/boekenkast-menu-20261203/publication-approval.json"
   }
 }
