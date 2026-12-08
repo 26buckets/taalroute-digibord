@@ -1,0 +1,122 @@
+[
+  {
+    "app": "actief",
+    "width": 320,
+    "theme": "light",
+    "preview": true,
+    "pass": true,
+    "destinations": [
+      "studio",
+      "muziek",
+      "actief",
+      "spreektijd",
+      "klankstudio",
+      "missies",
+      "oppad",
+      "theaterlezen",
+      "zinnen",
+      "klink",
+      "luisteren"
+    ]
+  },
+  {
+    "app": "actief",
+    "width": 320,
+    "theme": "dark",
+    "preview": true,
+    "pass": true,
+    "destinations": [
+      "studio",
+      "muziek",
+      "actief",
+      "spreektijd",
+      "klankstudio",
+      "missies",
+      "oppad",
+      "theaterlezen",
+      "zinnen",
+      "klink",
+      "luisteren"
+    ]
+  },
+  {
+    "app": "actief",
+    "width": 390,
+    "theme": "light",
+    "preview": true,
+    "pass": true,
+    "destinations": [
+      "studio",
+      "muziek",
+      "actief",
+      "spreektijd",
+      "klankstudio",
+      "missies",
+      "oppad",
+      "theaterlezen",
+      "zinnen",
+      "klink",
+      "luisteren"
+    ]
+  },
+  {
+    "app": "actief",
+    "width": 390,
+    "theme": "dark",
+    "preview": true,
+    "pass": true,
+    "destinations": [
+      "studio",
+      "muziek",
+      "actief",
+      "spreektijd",
+      "klankstudio",
+      "missies",
+      "oppad",
+      "theaterlezen",
+      "zinnen",
+      "klink",
+      "luisteren"
+    ]
+  },
+  {
+    "app": "actief",
+    "width": 1440,
+    "theme": "light",
+    "preview": true,
+    "pass": true,
+    "destinations": [
+      "studio",
+      "muziek",
+      "actief",
+      "spreektijd",
+      "klankstudio",
+      "missies",
+      "oppad",
+      "theaterlezen",
+      "zinnen",
+      "klink",
+      "luisteren"
+    ]
+  },
+  {
+    "app": "actief",
+    "width": 1440,
+    "theme": "dark",
+    "preview": true,
+    "pass": true,
+    "destinations": [
+      "studio",
+      "muziek",
+      "actief",
+      "spreektijd",
+      "klankstudio",
+      "missies",
+      "oppad",
+      "theaterlezen",
+      "zinnen",
+      "klink",
+      "luisteren"
+    ]
+  }
+]

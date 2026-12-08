@@ -17,8 +17,8 @@
     "tests/tongbrekers-browser.cjs": "06ade78cdf650ad4728cb58f1ec15107e4ad4103fb4b61f4e190c241f8394455",
     "tests/header-actions.cjs": "2ff41a37604aef410e2ca2e3bd38259ed60775b7d677f3db11944ac2e8992859",
     "taalroute-menu/studio.svg": "56a167248fb18e934b74be11e1481bfc25148e3867530eae6beddef679d872c3",
-    "settings/index.html": "586ddfb1a53206a67ca097dc7ecb1d27fc07bb6e12effad2efc308269d06b067",
-    "index.html": "234bb660bd2e52944b9caa0cc6a973f80fe0b4123e40d244320d5e7eb6dc01cc",
+    "settings/index.html": "8a62fc22d6da80920925e4fbf5b477c333b123d4b3fa65f9ecb9ced8b91047bf",
+    "index.html": "0040735921dd7e76a22e5963456c89c65068bb6a1ade5fbc06abde1fb1a72089",
     "taalroute-menu/appearance.js": "7b45b09d5f4ed7ae637437588a9b33d6e633136f316fdc8e00ba577f00a7ce95",
     "taalroute-menu/menu-controls.js": "aabbf5fffd9acaaa1599217f2f910a474e8776a1f484750e9a00ff353d41bae6",
     "taalroute-menu/menu-controls.css": "29548e0911f49513a3ac10eec4a56cd8d306037d8cbdcf057f0f099f47d6a050",
@@ -32,7 +32,7 @@
   "approval": "Nico, 22 oktober 2026: Zorg dat het overal zo is, inclusief Actief en Spreektijd. Headerindeling daarna vastzetten; verdere wijzigingen alleen na mijn toestemming.",
   "approvedSourceCommit": "9994d9c1f7159af8412b4f7e846b8e54559eb350",
   "liveVersion": "3d480065-6593-49a7-b178-c2170abfd940",
-  "futureChangesRequire": "Nieuwe expliciete toestemming van Nico vóór iedere wijziging aan de headerindeling.",
+  "futureChangesRequire": "Nieuwe expliciete toestemming van Nico v\u00f3\u00f3r iedere wijziging aan de headerindeling.",
   "studioMenuAddition": {
     "date": "2026-10-22",
     "approvedBy": "Nico",
@@ -49,7 +49,7 @@
   },
   "menuAfwerking20261024": {
     "authorization": "Nico: Trek die laatste verschillen gelijk: dubbele labels bij Klankstudio weg, iconen bij Actief kleiner en het theatericoon goed zichtbaar in donker. Controleer ook mobiel en zet het online, met behoud van alle functies.",
-    "scope": "Bestaande menu-iconen zijn 19 × 19 pixels; klikgebieden blijven minimaal 44 pixels. De niveaukeuze krijgt voldoende breedte op mobiel. Alle routes, inhoud, media en lokale opslag blijven behouden.",
+    "scope": "Bestaande menu-iconen zijn 19 \u00d7 19 pixels; klikgebieden blijven minimaal 44 pixels. De niveaukeuze krijgt voldoende breedte op mobiel. Alle routes, inhoud, media en lokale opslag blijven behouden.",
     "baseCommit": "39b9d02ecf7e8c1bb9cfbe65f6ec90f47d507bd1",
     "status": "published-verified-frozen",
     "record": "MENU-AFWERKING-20261024.md",
@@ -83,7 +83,7 @@
   },
   "klinkAppMenu20261024": {
     "approvedBy": "Nico",
-    "request": "Ook KLINK in alle appmenu’s toevoegen",
+    "request": "Ook KLINK in alle appmenu\u2019s toevoegen",
     "headerPreserved": true,
     "evidence": "KLINK-APPMENU-20261024.json"
   },
@@ -167,5 +167,9 @@
     "published": true,
     "sourceCommit": "fb9734845faaa8ae588a38ca1fc21e9edd8a2f0f",
     "liveVersion": "8d4a6573-8f79-47a0-9909-6695e030f740"
+  },
+  "digibordMenu20261208": {
+    "record": "docs/digibord-menu-20261208/approval.json",
+    "scope": "Only hide DigiBord app-menu destination; retain website and all functions"
   }
 }

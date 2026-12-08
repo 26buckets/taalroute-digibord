@@ -1,0 +1,17 @@
+{
+  "approvedBy": "Nico",
+  "date": "2026-12-08",
+  "request": "Nico, 8 december 2026: Alleen uit alle menu\u2019s halen. Je hebt ook toestemming voor alle Taalroute onderdelen. Ik geef je die nu direct.",
+  "scope": "Only remove DigiBord app-menu destination; direct website, lesson links, content, media, storage and header layout remain unchanged.",
+  "source": "fe569118c509a107f9e7955d15b25f42af716546",
+  "publicationAuthorized": true,
+  "files": {
+    "index.html": "0040735921dd7e76a22e5963456c89c65068bb6a1ade5fbc06abde1fb1a72089",
+    "settings/index.html": "8a62fc22d6da80920925e4fbf5b477c333b123d4b3fa65f9ecb9ced8b91047bf"
+  },
+  "before": {
+    "index.html": "234bb660bd2e52944b9caa0cc6a973f80fe0b4123e40d244320d5e7eb6dc01cc",
+    "settings/index.html": "586ddfb1a53206a67ca097dc7ecb1d27fc07bb6e12effad2efc308269d06b067"
+  },
+  "restoreFreezeAfterPublication": true
+}

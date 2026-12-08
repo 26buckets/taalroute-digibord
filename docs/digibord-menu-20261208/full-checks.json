@@ -1,0 +1,12 @@
+{
+  "sourceChecks": "npm test, test:activities, lint, types, build passed",
+  "banksBrowser": 1200,
+  "grammarTasks": 1440,
+  "grammarSurfaces": 7200,
+  "grammarPassed": true,
+  "quickEntryPassed": true,
+  "tonguePassed": true,
+  "tongueTestEnvironment": "Native ACTIEF_TEST_URL on localhost HTTP. File-URL attempt could not close cross-frame settings; production-equivalent HTTP passed without source edits.",
+  "p0Passed": true,
+  "rebusesPassed": true
+}
