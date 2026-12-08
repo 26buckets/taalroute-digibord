@@ -1,0 +1,140 @@
+{
+  "sourceCommit": "0bc36cf0d460839b621b837a334fffdec9dad34d",
+  "version": "f987a77a-7569-4ccf-8c72-2188d17af7e2",
+  "checks": [
+    {
+      "app": "actief",
+      "width": 320,
+      "theme": "light",
+      "live": true,
+      "pass": true,
+      "destinations": [
+        "studio",
+        "muziek",
+        "actief",
+        "spreektijd",
+        "klankstudio",
+        "missies",
+        "oppad",
+        "theaterlezen",
+        "zinnen",
+        "klink",
+        "luisteren"
+      ]
+    },
+    {
+      "app": "actief",
+      "width": 320,
+      "theme": "dark",
+      "live": true,
+      "pass": true,
+      "destinations": [
+        "studio",
+        "muziek",
+        "actief",
+        "spreektijd",
+        "klankstudio",
+        "missies",
+        "oppad",
+        "theaterlezen",
+        "zinnen",
+        "klink",
+        "luisteren"
+      ]
+    },
+    {
+      "app": "actief",
+      "width": 390,
+      "theme": "light",
+      "live": true,
+      "pass": true,
+      "destinations": [
+        "studio",
+        "muziek",
+        "actief",
+        "spreektijd",
+        "klankstudio",
+        "missies",
+        "oppad",
+        "theaterlezen",
+        "zinnen",
+        "klink",
+        "luisteren"
+      ]
+    },
+    {
+      "app": "actief",
+      "width": 390,
+      "theme": "dark",
+      "live": true,
+      "pass": true,
+      "destinations": [
+        "studio",
+        "muziek",
+        "actief",
+        "spreektijd",
+        "klankstudio",
+        "missies",
+        "oppad",
+        "theaterlezen",
+        "zinnen",
+        "klink",
+        "luisteren"
+      ]
+    },
+    {
+      "app": "actief",
+      "width": 1440,
+      "theme": "light",
+      "live": true,
+      "pass": true,
+      "destinations": [
+        "studio",
+        "muziek",
+        "actief",
+        "spreektijd",
+        "klankstudio",
+        "missies",
+        "oppad",
+        "theaterlezen",
+        "zinnen",
+        "klink",
+        "luisteren"
+      ]
+    },
+    {
+      "app": "actief",
+      "width": 1440,
+      "theme": "dark",
+      "live": true,
+      "pass": true,
+      "destinations": [
+        "studio",
+        "muziek",
+        "actief",
+        "spreektijd",
+        "klankstudio",
+        "missies",
+        "oppad",
+        "theaterlezen",
+        "zinnen",
+        "klink",
+        "luisteren"
+      ]
+    }
+  ],
+  "liveFiles": [
+    {
+      "path": "dist/index.html",
+      "sha256": "0040735921dd7e76a22e5963456c89c65068bb6a1ade5fbc06abde1fb1a72089",
+      "match": true
+    },
+    {
+      "path": "dist/settings/index.html",
+      "sha256": "8a62fc22d6da80920925e4fbf5b477c333b123d4b3fa65f9ecb9ced8b91047bf",
+      "match": true
+    }
+  ],
+  "frozen": true,
+  "scope": "Only DigiBord app-menu entry removed; website online; other content, layout, functions and storage preserved."
+}
