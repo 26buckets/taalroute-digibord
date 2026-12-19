@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "frozen": false,
+  "frozen": true,
   "version": "1.25.0",
   "approvedCommit": "e4b6431968a683e9a3d4c7153fed5e91c86e9995",
   "approvedTag": "v1.25.0-approved-20261016",
   "cloudflareDeployment": "184e28ad-34e7-4c57-b9ff-b166de4d0c10",
   "manifest": "publication/frozen-v01.25-release.json",
   "manifestSha256": "6c1c084e370928125c1f3e7271abc7cae979bbf6e635cfa0f69ec5dd28637c7d",
-  "decision": "Ja, voer alle zeven fasen door, ook bij de vastgezette onderdelen. Behoud alle functies en de bestaande vormgeving. Controleer alles lokaal, zet het online en zet het daarna weer vast. Geef me een overzicht van de winst per app.",
+  "decision": "Lichtere opening online gecontroleerd, publicatie opnieuw vastgezet.",
   "releaseDecision": "publication/header-20261022.json",
   "headerSourceCommit": "69fe09b6040d6a7feab9c41aa576cad2b79f43cc",
   "headerLiveVersion": "9d21274b-b3cc-428b-9253-eb8a9ae61dbb",
-  "currentApprovedCommit": "e73aa386693a7c7569fc4d870bd0db2e79bf9b16",
-  "currentCloudflareDeployment": "28f1c1b3-b8d9-4e99-88fc-39349ec4f1e9",
-  "liveReview": "docs/studio-menu-20261219/live.json",
+  "currentApprovedCommit": "e3d5e63db56392b20f7cffde15d6c63927bd3558",
+  "currentCloudflareDeployment": "1654f986-e736-4d42-8946-aac0c646ba0c",
+  "liveReview": "docs/opening-20261219/live.json",
   "inlineHeader20261110": {
     "request": "Ja, dit is wat ik bedoel. Trek deze header nu door naar alle Taalroute-apps, met de appnaam altijd naast het logo en alle knoppen vierkant. zet alles online",
     "record": "docs/header-inline-20261110/approval.json",
@@ -58,6 +58,6 @@
   "performance20261219": {
     "record": "docs/opening-20261219/approval.json",
     "restoreFreezeAfterPublication": true,
-    "completed": false
+    "completed": true
   }
 }

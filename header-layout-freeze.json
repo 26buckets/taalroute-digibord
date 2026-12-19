@@ -192,6 +192,9 @@
   },
   "performance20261219": {
     "record": "docs/opening-20261219/approval.json",
-    "layout": "frozen"
+    "layout": "frozen",
+    "published": true,
+    "sourceCommit": "e3d5e63db56392b20f7cffde15d6c63927bd3558",
+    "liveVersion": "1654f986-e736-4d42-8946-aac0c646ba0c"
   }
 }

@@ -1,0 +1,33 @@
+{
+  "sourceCommit": "e3d5e63db56392b20f7cffde15d6c63927bd3558",
+  "version": "1654f986-e736-4d42-8946-aac0c646ba0c",
+  "checks": [
+    [
+      "actief",
+      1440,
+      "dark"
+    ],
+    [
+      "actief",
+      1440,
+      "light"
+    ],
+    [
+      "actief",
+      390,
+      "dark"
+    ],
+    [
+      "actief",
+      390,
+      "light"
+    ]
+  ],
+  "liveFiles": [
+    "content-guidance.js",
+    "content-runtime.js",
+    "index.html"
+  ],
+  "frozen": true,
+  "scope": "Identieke menubestanden delen en dubbel rekenwerk voor historische opdrachten beperken"
+}
