@@ -199,6 +199,9 @@
   },
   "openingRound2": {
     "layout": "frozen",
-    "record": "docs/laadwinst-20261219/approval.json"
+    "record": "docs/laadwinst-20261219/approval.json",
+    "published": true,
+    "sourceCommit": "c6efe653ce10ba3d0bce3246e91dad0d45ef677c",
+    "liveVersion": "73a55f12-51f2-4eed-984c-197e67b41a0b"
   }
 }
