@@ -45,9 +45,9 @@
    const prior={...entry,bank:previous,immutableKey:previous.source_sha256||fingerprint(previous.items.map(contentData))};
    for(const item of previous.items){
     if(!ids.has(item.content_item_id)||item.content_bank_id!==bank.bank_id)fail('BLOCKED_SCHEMA_VERSION','Vorige versie hoort bij andere opdrachten.');
-    itemEntries.set(item,prior);const ref=contentRef(item);
-    if(history.has(ref.immutable_version_ref))fail('BLOCKED_SCHEMA_VERSION','Dubbele vorige inhoudsversie.');
-    history.set(ref.immutable_version_ref,item);
+    itemEntries.set(item,prior);const key=immutableRef(item,prior);
+    if(history.has(key))fail('BLOCKED_SCHEMA_VERSION','Dubbele vorige inhoudsversie.');
+    history.set(key,item);
    }
   }
   return entry;
@@ -175,7 +175,9 @@
   if(total<targetDurationSeconds||!minimumMet())fail('BLOCKED_CAPACITY','Onvoldoende content voor de gekozen tijdsduur of verdeling. Maak de selectie ruimer of kies een kortere duur.');
   return selected;
  }
- function contentRef(item){const entry=itemEntries.get(item),bank=entry.bank;return {content_item_id:item.content_item_id,content_item_version:item.version,content_bank_id:item.content_bank_id,source_version:bank.source_version,immutable_version_ref:bank.bank_id+'@'+entry.immutableKey+'/'+item.content_item_id+'@'+item.version,content_hash:fingerprint(contentData(item))}}
+ // Only hash the full contents when a reference is actually requested.
+ function immutableRef(item,entry){const bank=entry.bank;return bank.bank_id+'@'+entry.immutableKey+'/'+item.content_item_id+'@'+item.version}
+ function contentRef(item){const entry=itemEntries.get(item),bank=entry.bank;return {content_item_id:item.content_item_id,content_item_version:item.version,content_bank_id:item.content_bank_id,source_version:bank.source_version,immutable_version_ref:immutableRef(item,entry),content_hash:fingerprint(contentData(item))}}
  function itemByRef(ref){
   const current=byId.get(ref.content_item_id),item=current&&stable(contentRef(current))===stable(ref)?current:history.get(ref.immutable_version_ref);
   if(!item||stable(contentRef(item))!==stable(ref))fail('BLOCKED_VERSION_UNAVAILABLE','Deze oude inhoudsversie is niet beschikbaar.');

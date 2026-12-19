@@ -18,7 +18,7 @@
     "tests/header-actions.cjs": "2ff41a37604aef410e2ca2e3bd38259ed60775b7d677f3db11944ac2e8992859",
     "taalroute-menu/studio.svg": "56a167248fb18e934b74be11e1481bfc25148e3867530eae6beddef679d872c3",
     "settings/index.html": "a67a10dfda101c4953458a9f3593a08351bd44fd5251b60111faf7299328a612",
-    "index.html": "0040735921dd7e76a22e5963456c89c65068bb6a1ade5fbc06abde1fb1a72089",
+    "index.html": "e2faf64acb8ca62305bbf2df3e1817f9e271d3e218de2ea6f025e50116639aa6",
     "taalroute-menu/appearance.js": "7b45b09d5f4ed7ae637437588a9b33d6e633136f316fdc8e00ba577f00a7ce95",
     "taalroute-menu/menu-controls.js": "61c11924977129e4ecc09861db48778b708f78bfe75b78725e7a1fad2828e399",
     "taalroute-menu/menu-controls.css": "29548e0911f49513a3ac10eec4a56cd8d306037d8cbdcf057f0f099f47d6a050",
@@ -189,5 +189,9 @@
     "published": true,
     "sourceCommit": "e73aa386693a7c7569fc4d870bd0db2e79bf9b16",
     "liveVersion": "28f1c1b3-b8d9-4e99-88fc-39349ec4f1e9"
+  },
+  "performance20261219": {
+    "record": "docs/opening-20261219/approval.json",
+    "layout": "frozen"
   }
 }

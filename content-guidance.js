@@ -107,7 +107,12 @@
   for(const group of ['sources','examples','bindings'])for(const key of Object.keys(addition[group]||{}))if(data[group][key])throw new Error('Dubbele uitleg: '+key);
   for(const group of ['sources','examples','bindings'])Object.assign(data[group],addition[group]||{});
  }
- function registerHistorical(bank){const prior=structuredClone(bank.guidance||{sources:{},bindings:{},examples:{}});completion(bank.items,prior);data.historicalBindings??={};for(const [id,b] of Object.entries(prior.bindings))data.historicalBindings[id+'@'+b.item_version]=b;}
+ function registerHistorical(bank){// Completion writes to the three dictionaries and individual binding records.
+  // Leave their large, read-only example and source descriptions shared.
+  const source=bank.guidance;
+  const prior={sources:{...source?.sources},examples:{...source?.examples},bindings:{}};
+  for(const [id,value] of Object.entries(source?.bindings||{}))prior.bindings[id]={...value};
+  completion(bank.items,prior);data.historicalBindings??={};for(const [id,b] of Object.entries(prior.bindings))data.historicalBindings[id+'@'+b.item_version]=b;}
  const api=Object.freeze({registerHistorical,mapping,summarize,row,bind,open,register,complete:items=>completion(items,data)});
  if(typeof module==='object'&&module.exports)module.exports=api;else root.ContentGuidance=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
