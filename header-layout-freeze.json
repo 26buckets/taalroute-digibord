@@ -185,6 +185,9 @@
       "taalroute-menu/header-controls.js": "7330935581206736ee0aa6e256073f74ded7530cb1f6afb356b4961b043c3ba9",
       "taalroute-menu/menu-controls.js": "61c11924977129e4ecc09861db48778b708f78bfe75b78725e7a1fad2828e399"
     },
-    "frozen": true
+    "frozen": true,
+    "published": true,
+    "sourceCommit": "e73aa386693a7c7569fc4d870bd0db2e79bf9b16",
+    "liveVersion": "28f1c1b3-b8d9-4e99-88fc-39349ec4f1e9"
   }
 }

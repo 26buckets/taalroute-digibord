@@ -1,0 +1,62 @@
+{
+  "sourceCommit": "e73aa386693a7c7569fc4d870bd0db2e79bf9b16",
+  "version": "28f1c1b3-b8d9-4e99-88fc-39349ec4f1e9",
+  "checks": [
+    {
+      "app": "actief",
+      "route": "",
+      "width": 320,
+      "theme": "light",
+      "passCheck": true
+    },
+    {
+      "app": "actief",
+      "route": "",
+      "width": 320,
+      "theme": "dark",
+      "passCheck": true
+    },
+    {
+      "app": "actief",
+      "route": "",
+      "width": 390,
+      "theme": "light",
+      "passCheck": true
+    },
+    {
+      "app": "actief",
+      "route": "",
+      "width": 390,
+      "theme": "dark",
+      "passCheck": true
+    },
+    {
+      "app": "actief",
+      "route": "",
+      "width": 1440,
+      "theme": "light",
+      "passCheck": true
+    },
+    {
+      "app": "actief",
+      "route": "",
+      "width": 1440,
+      "theme": "dark",
+      "passCheck": true
+    }
+  ],
+  "liveFiles": [
+    {
+      "path": "dist/index.html",
+      "sha256": "0040735921dd7e76a22e5963456c89c65068bb6a1ade5fbc06abde1fb1a72089",
+      "match": true
+    },
+    {
+      "path": "dist/settings/index.html",
+      "sha256": "a67a10dfda101c4953458a9f3593a08351bd44fd5251b60111faf7299328a612",
+      "match": true
+    }
+  ],
+  "frozen": true,
+  "scope": "Docentmenu vereenvoudigd met behoud van functies en inhoud."
+}
