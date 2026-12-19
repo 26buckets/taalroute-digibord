@@ -1,0 +1,30 @@
+[
+  {
+    "app": "actief",
+    "route": "",
+    "width": 390,
+    "theme": "light",
+    "passCheck": true
+  },
+  {
+    "app": "actief",
+    "route": "",
+    "width": 390,
+    "theme": "dark",
+    "passCheck": true
+  },
+  {
+    "app": "actief",
+    "route": "",
+    "width": 1440,
+    "theme": "light",
+    "passCheck": true
+  },
+  {
+    "app": "actief",
+    "route": "",
+    "width": 1440,
+    "theme": "dark",
+    "passCheck": true
+  }
+]

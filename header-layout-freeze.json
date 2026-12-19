@@ -6,7 +6,7 @@
   "instruction": "HEADER-AFSPRAAK.md",
   "files": {
     "taalroute-menu/header-controls.css": "c0c8aeff602520ab657ae32100f18a65e6cacc3e47d2bb83c81cd67b130bf7e8",
-    "taalroute-menu/header-controls.js": "69b996103aa9b2d6544fb1d91b465178e892475e7ffed4471f0a0b33e8f5951e",
+    "taalroute-menu/header-controls.js": "7330935581206736ee0aa6e256073f74ded7530cb1f6afb356b4961b043c3ba9",
     "tests/landing-activities.cjs": "8d22d51f80d1dea8f3900636277fb62ba22d87385a75776adf84b8eb8a82b700",
     "tests/banks-v2.cjs": "43a15dcbf8549618efa061b53737989e767e5695b06af6abc5a4e37945045d07",
     "tests/content-guidance-browser.cjs": "26bef7f77c01ec6830435156461ae11a3e98aef78389850d79a2f6e9862847c2",
@@ -17,13 +17,13 @@
     "tests/tongbrekers-browser.cjs": "06ade78cdf650ad4728cb58f1ec15107e4ad4103fb4b61f4e190c241f8394455",
     "tests/header-actions.cjs": "2ff41a37604aef410e2ca2e3bd38259ed60775b7d677f3db11944ac2e8992859",
     "taalroute-menu/studio.svg": "56a167248fb18e934b74be11e1481bfc25148e3867530eae6beddef679d872c3",
-    "settings/index.html": "8a62fc22d6da80920925e4fbf5b477c333b123d4b3fa65f9ecb9ced8b91047bf",
+    "settings/index.html": "a67a10dfda101c4953458a9f3593a08351bd44fd5251b60111faf7299328a612",
     "index.html": "0040735921dd7e76a22e5963456c89c65068bb6a1ade5fbc06abde1fb1a72089",
     "taalroute-menu/appearance.js": "7b45b09d5f4ed7ae637437588a9b33d6e633136f316fdc8e00ba577f00a7ce95",
-    "taalroute-menu/menu-controls.js": "aabbf5fffd9acaaa1599217f2f910a474e8776a1f484750e9a00ff353d41bae6",
+    "taalroute-menu/menu-controls.js": "61c11924977129e4ecc09861db48778b708f78bfe75b78725e7a1fad2828e399",
     "taalroute-menu/menu-controls.css": "29548e0911f49513a3ac10eec4a56cd8d306037d8cbdcf057f0f099f47d6a050",
     "dist/taalroute-menu/appearance.js": "7b45b09d5f4ed7ae637437588a9b33d6e633136f316fdc8e00ba577f00a7ce95",
-    "dist/taalroute-menu/menu-controls.js": "aabbf5fffd9acaaa1599217f2f910a474e8776a1f484750e9a00ff353d41bae6",
+    "dist/taalroute-menu/menu-controls.js": "61c11924977129e4ecc09861db48778b708f78bfe75b78725e7a1fad2828e399",
     "dist/taalroute-menu/menu-controls.css": "29548e0911f49513a3ac10eec4a56cd8d306037d8cbdcf057f0f099f47d6a050",
     "taalroute-menu/taalroute-actief-dark.svg": "8c03ef39f7bc123a882ab51161db6dfe955860d062c09a7afbbcb6ed3a597fdf",
     "app-navigation.css": "825c4d5fe46573f51f31bd6312af738cf172ee0136daf461551d7a75d083754a",
@@ -174,5 +174,17 @@
     "published": true,
     "sourceCommit": "0bc36cf0d460839b621b837a334fffdec9dad34d",
     "liveVersion": "f987a77a-7569-4ccf-8c72-2188d17af7e2"
+  },
+  "studioMenu20261219": {
+    "request": "Nico, 19 december 2026. Goedgekeurd Studiomenu en vereenvoudiging per app publiceren met functiebehoud en daarna vastzetten.",
+    "base": "8ac9ff174103ead20b4d124638e5c1c836dfafb9",
+    "files": {
+      "taalroute-menu/header-controls.7330935581206736.js": "7330935581206736ee0aa6e256073f74ded7530cb1f6afb356b4961b043c3ba9",
+      "taalroute-menu/menu-controls.233cf1aa7f302e42.js": "233cf1aa7f302e428b0de1cf7115c0c03c14cac31ab83a6828a532f5c4eafc4e",
+      "settings/index.html": "a67a10dfda101c4953458a9f3593a08351bd44fd5251b60111faf7299328a612",
+      "taalroute-menu/header-controls.js": "7330935581206736ee0aa6e256073f74ded7530cb1f6afb356b4961b043c3ba9",
+      "taalroute-menu/menu-controls.js": "61c11924977129e4ecc09861db48778b708f78bfe75b78725e7a1fad2828e399"
+    },
+    "frozen": true
   }
 }

@@ -98,15 +98,24 @@
       }
       if(compact.matches&&screen.parentElement!==displayGroup)displayGroup.append(screen);
     }
-    const actions=[material,help,...(displayGroup&&compact.matches?[]:[screen])].filter(Boolean);
-    if(compact.matches){
-      let anchor=[...panel.children].find(e=>!actions.includes(e)&&!e.matches('.tr-teacher-shortcuts,.tr-menu-appearance')&&e!==navigation&&!(header.id==='appHeader'&&(e===center||e.hasAttribute('data-menu-resume'))))||null;
-      for(const action of [...actions].reverse()){if(action.nextSibling!==anchor||action.parentElement!==panel)panel.insertBefore(action,anchor);anchor=action;}
-      if(narrow.matches&&navigation&&navigation.nextSibling!==anchor)panel.insertBefore(navigation,anchor);
-    }else{
-      let anchor=menu;
-      for(const action of [...actions].reverse()){if(action.nextSibling!==anchor||action.parentElement!==row)row.insertBefore(action,anchor);anchor=action;}
+    // The original guide still handles context, keyboard and special routes.
+    if(help.parentElement!==panel)panel.append(help);
+    if(panel.querySelector('.tr-teacher-shortcut'))help.style.setProperty('display','none','important');
+    if(material){
+      const target=panel.querySelector('a.tr-teacher-shortcut');
+      if(target && target.href===material.href){
+        if(!target.dataset.materialForward){
+          target.dataset.materialForward='true';
+          target.addEventListener('click',event=>{event.preventDefault();material.click();});
+        }
+        material.style.setProperty('display','none','important');
+      }else if(material.title!=='Lesmateriaal'){
+        material.title='Lesmateriaal';material.setAttribute('aria-label','Lesmateriaal');
+        const text=material.querySelector('span');if(text)text.textContent='Lesmateriaal';
+      }
+      if(material.parentElement!==panel)panel.insertBefore(material,help);
     }
+    if(screen && !(displayGroup&&compact.matches) && (screen.parentElement!==row||screen.nextElementSibling!==menu))row.insertBefore(screen,menu);
     if(header.id==='appHeader'&&center?.parentElement===panel){
       const shortcuts=panel.querySelector('.tr-menu-appearance')||panel.querySelector('.tr-teacher-shortcuts');
       if(shortcuts){if(shortcuts.nextElementSibling!==center)shortcuts.after(center);}else if(panel.firstElementChild!==center)panel.prepend(center);

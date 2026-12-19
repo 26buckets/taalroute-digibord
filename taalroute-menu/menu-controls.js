@@ -41,7 +41,7 @@
       teacher.className = 'tr-teacher-shortcut';
       teacher.style.setProperty('border-radius', '8px', 'important');
       teacher.href = teacherHref;
-      teacher.innerHTML = icon('teacher')+'<span>Docentgedeelte</span>';
+      teacher.innerHTML = icon('teacher')+'<span>Lesmateriaal</span>';
       if (new URL(teacher.href).origin !== location.origin) {
         teacher.target = '_blank';
         teacher.rel = 'noopener noreferrer';

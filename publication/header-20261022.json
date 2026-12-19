@@ -18,14 +18,14 @@
     "overstap-actief.html": "fa881b8c8d4d8f0fcc0c622989e44b704679b4cf98613a7a89e3a6ecf9a6bdff",
     "overstap-actief.js": "0d98139fbea4cc90d1b2534356836be4cb8d53f13f307d46ee4b16fbfee9eb6a",
     "package.json": "8f46039559dfb2acba4d07a73eeb02e30232131d7117ee6368f5e6c1782b72a3",
-    "publication-freeze.json": "a193f6c7d2269bf2ec3d89af61d07f01d2515d188622b4f0adf9ff2a4398e35f",
+    "publication-freeze.json": "c39e7d9f8f1d0999d4e75d99edf004eab2dc6ed831587069f37d0b88ec644565",
     "publication/MIGRATIE-ACTIEF-20261020.md": "1d93dc2a75ab6a49af8482a4a91a3a30c7f6abc0573d282b01b91383b53b6de8",
     "publication/freeze-20261016.json": "baac5fdb4dcbf5b6205e3fd978f1521a4b4cb8a20ee4412631c940b8176042ef",
     "scripts/build.cjs": "54651914ce63733e293750bf1b9e74f569bc2062c5abb329cbe96eecaceede10",
     "scripts/check-publication.cjs": "6441350e1c9393ec92d7db229ca1a8b445fd575d8f983ff080625d8f4dbbeec4",
     "scripts/publication-contract.cjs": "fb2f8825ba884402f6c7728d5e9be494e4902a2891f9d9488290a96b868ecaea",
     "settings/content-overview.js": "61aebf3dfdbad46b99266e52c62962ee7a6e47479c8bf901189f17e8ab651a3a",
-    "settings/index.html": "8a62fc22d6da80920925e4fbf5b477c333b123d4b3fa65f9ecb9ced8b91047bf",
+    "settings/index.html": "a67a10dfda101c4953458a9f3593a08351bd44fd5251b60111faf7299328a612",
     "settings/settings.js": "861dec82411aea222a2a7a883f5f6321490b22be8d2b74bcb525659f0878627a",
     "taalroute-menu/actief.svg": "fd1d3e9e931ebec54bc7eea11d6b0718319a413ed70c334a8f4599bf24c64e79",
     "tests/actief-transfer.cjs": "18fa9db6a56014b4a485899f77ce551f98aaadec8a33be74e9aa98eb457aee4b",
@@ -36,15 +36,15 @@
     "wrangler.jsonc": "9e345050ad42b7ad133072c97b337c46128381c7e2d3ae7fae07c62f8f3ee0b6",
     "zinnenbouwer.html": "490a1f28608e0e4b750cb6f16177287d36893ac2a7118b83becf496e43913161",
     "taalroute-menu/header-controls.css": "c0c8aeff602520ab657ae32100f18a65e6cacc3e47d2bb83c81cd67b130bf7e8",
-    "taalroute-menu/header-controls.js": "69b996103aa9b2d6544fb1d91b465178e892475e7ffed4471f0a0b33e8f5951e",
+    "taalroute-menu/header-controls.js": "7330935581206736ee0aa6e256073f74ded7530cb1f6afb356b4961b043c3ba9",
     "taalroute-menu/menu.js": "4840e3f63dac33dd5ea5eeb091ff250775c821b9a8137586fa48805bf3749299",
     "taalroute-menu/zinnen.svg": "e73cb98cc177a0f2d16a957ff697e40fb65e382c327cbe0b51a6dc2c23bf8a9c",
     "publication/HDR001-20261022.md": "b46702d42be128bd888a8e3da01f1f0a49b8db88626b5c751a3cffd41b608008",
     "HEADER-AFSPRAAK.md": "bc7751d49b7e823744a2e2eda364abfacbd18df5c985b8e4c47dd379884e05e8",
-    "header-layout-freeze.json": "6795629016a051061da17778963713b451b240e8008e037848a9772a877299a9",
+    "header-layout-freeze.json": "f60d7a9b8dc9498497065518e2de1eb4821e2a8f173ee608607cff7912d2ae66",
     "taalroute-menu/studio.svg": "56a167248fb18e934b74be11e1481bfc25148e3867530eae6beddef679d872c3",
     "taalroute-menu/appearance.js": "7b45b09d5f4ed7ae637437588a9b33d6e633136f316fdc8e00ba577f00a7ce95",
-    "taalroute-menu/menu-controls.js": "aabbf5fffd9acaaa1599217f2f910a474e8776a1f484750e9a00ff353d41bae6",
+    "taalroute-menu/menu-controls.js": "61c11924977129e4ecc09861db48778b708f78bfe75b78725e7a1fad2828e399",
     "taalroute-menu/menu-controls.css": "29548e0911f49513a3ac10eec4a56cd8d306037d8cbdcf057f0f099f47d6a050",
     "MENU-AFWERKING-20261024.md": "bc75d03159e5d77517299405b59442f48e12906a07babeccd339ce735487f917",
     "MENU-OPSCHONING-20261024.md": "66493421e6bd9136fee990d2e3079bd4221b69356591d7d15210c491663c0e3b",
@@ -295,13 +295,15 @@
     "taalroute-menu/appearance.7b45b09d5f4ed7ae.js": "7b45b09d5f4ed7ae637437588a9b33d6e633136f316fdc8e00ba577f00a7ce95",
     "taalroute-menu/header-controls.69b996103aa9b2d6.js": "69b996103aa9b2d6544fb1d91b465178e892475e7ffed4471f0a0b33e8f5951e",
     "taalroute-menu/header-controls.c0c8aeff602520ab.css": "c0c8aeff602520ab657ae32100f18a65e6cacc3e47d2bb83c81cd67b130bf7e8",
-    "taalroute-menu/menu-assets.json": "06f0ca66cadf0f7c79fe89aafee2371b7fc44544a584931b3143f903aead77e3",
+    "taalroute-menu/menu-assets.json": "5e75a7953bab45d1f003e1f399885a957e8f007ba0f6664fe1fc89184f6c5692",
     "taalroute-menu/menu-controls.29548e0911f49513.css": "29548e0911f49513a3ac10eec4a56cd8d306037d8cbdcf057f0f099f47d6a050",
     "taalroute-menu/menu-controls.c436f0e1e2f0835b.js": "c436f0e1e2f0835b12cc59547add0874a96b4620af177790c34d747836cb555d",
     "taalroute-menu/menu.3b586219f4863f56.css": "3b586219f4863f5640ec62d7bec74bbe03ea352c160a6c68cf4defc36b6caac7",
     "taalroute-menu/menu.4840e3f63dac33dd.js": "4840e3f63dac33dd5ea5eeb091ff250775c821b9a8137586fa48805bf3749299",
     "taalroute-menu/share-controls.15057ff2c8df707f.js": "15057ff2c8df707fbcba4de55cb0203c6c4ba239c83129294ed5911a12609399",
-    "taalroute-menu/share-controls.js": "15057ff2c8df707fbcba4de55cb0203c6c4ba239c83129294ed5911a12609399"
+    "taalroute-menu/share-controls.js": "15057ff2c8df707fbcba4de55cb0203c6c4ba239c83129294ed5911a12609399",
+    "taalroute-menu/header-controls.7330935581206736.js": "7330935581206736ee0aa6e256073f74ded7530cb1f6afb356b4961b043c3ba9",
+    "taalroute-menu/menu-controls.233cf1aa7f302e42.js": "233cf1aa7f302e428b0de1cf7115c0c03c14cac31ab83a6828a532f5c4eafc4e"
   },
   "explicitPublicationApproval": "voer dit uit en publiceer",
   "previousDecision": "docs/performance-20261113/previous-decision.json",
@@ -407,7 +409,7 @@
     "status": "published-verified-frozen"
   },
   "menuReview20261127": {
-    "request": "Nico vraagt een complete review, herstel en publicatie van het main menu: Boekenkast en Luisteren overal, het actuele Klink-logo, correcte logo’s en kleuren in licht en donker. Bestaande indeling, inhoud en functies behouden; Missies en Op Pad alleen docentmenu. Nico, 28 november: BETA-tekst precies midden in het label op alle websites.",
+    "request": "Nico vraagt een complete review, herstel en publicatie van het main menu: Boekenkast en Luisteren overal, het actuele Klink-logo, correcte logo\u2019s en kleuren in licht en donker. Bestaande indeling, inhoud en functies behouden; Missies en Op Pad alleen docentmenu. Nico, 28 november: BETA-tekst precies midden in het label op alle websites.",
     "record": "docs/menu-review-20261127/approval.json",
     "restoreFreezeAfterPublication": true
   },
@@ -432,5 +434,8 @@
   },
   "digibordMenu20261208": {
     "record": "docs/digibord-menu-20261208/publication-approval.json"
+  },
+  "studioMenu20261219": {
+    "record": "docs/studio-menu-20261219/publication-approval.json"
   }
 }
