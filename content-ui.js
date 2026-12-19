@@ -3,6 +3,13 @@
  const catalog=root.DIGIBORD_CONTENT_CATALOG,engineRegistry=root.GameEngineRegistry;
  if(!catalog||!root.ContentRuntime||!engineRegistry)return;
  function registerBank(bank,metadata){if(root.E1Release&&!root.DigiBordArchiveReview&&bank?.bank_id==='CB-QUICK-014'){ContentGuidance.registerHistorical(bank);return;}if(!root.DigiBordArchiveReview&&root.WZReviewed?.banks[bank?.bank_id]){ContentGuidance.registerHistorical(bank);metadata={...metadata,previousVersions:[bank]};bank=root.WZReviewed.banks[bank.bank_id]}const original=bank;bank=root.ConversationReview?.revise(bank)||bank;if(bank!==original){const prior=root.ConversationReview.revise(original,true);metadata={...metadata,previousVersions:[original,prior]};ContentGuidance.registerHistorical(original);ContentGuidance.registerHistorical(prior)}const canonical=!root.DigiBordArchiveReview&&root.E1Release?.banks[bank?.bank_id];if(canonical&&bank!==canonical){metadata={...metadata,previousVersions:[bank,...(metadata?.previousVersions||[])]};bank=canonical;}ContentRuntime.registerBank(bank,metadata);catalog.registerBank(bank,metadata);if(bank.guidance)ContentGuidance.register(bank.guidance);if(root.ContentUI){if(!root.DigiBordArchiveReview)root.GrammarCatalog.project(catalog,ContentRuntime,root.DigiRoutes);topicIndex=null;gameChoices.clear()}}
+ const routes=root.DigiRoutes,grammar=root.GrammarCatalog;
+ const routeOf=item=>routes.classification(item).displayRoute;
+ let routeRows;
+ if(root.PreparedPlay){
+  Object.assign(catalog,root.PreparedPlay.catalog);
+  routeRows=ContentRuntime.availableForPreparation();
+ }else{
  registerBank(ContentBankAdapters(WORD_CONTENT),{familyId:'words',label:'Woorden en zinnen',defaultDifficulty:'basis',description:'Begin met een korte zin en voeg daarna meer informatie toe.'});
  registerBank(root.WZ_PB003,{familyId:'words',excludedEngines:['DICE','MATCH','MEMORY','SORT']});
  registerBank(root.WZ_PB004,{familyId:'words',excludedEngines:['DICE','MATCH','MEMORY','SORT']});
@@ -109,17 +116,15 @@
   }).filter(t=>t.levels.length)})).filter(f=>f.topics.length);
  }
  // Project the catalog, never rewrite canonical item metadata or saved session refs.
- const routes=root.DigiRoutes;
- const routeOf=item=>routes.classification(item).displayRoute;
- const routeRows=root.ReleasePolicy?.enabled?ContentRuntime.availableForPreparation():ContentRuntime.items();
+ routeRows=root.ReleasePolicy?.enabled?ContentRuntime.availableForPreparation():ContentRuntime.items();
  for(const f of catalog.families)for(const t of f.topics){
   const rows=routeRows.filter(i=>ContentRuntime.inTopic(i,t.sourceTopics||[t.id]));
   t.levels=routes.ordered(rows.map(routeOf));
   for(const sub of t.subtopics||[])sub.levels=routes.ordered(rows.filter(i=>sub.id==='all'||i.language_function===sub.id).map(routeOf));
   for(const profile of t.profiles||[]){profile.sourceLevel??=profile.level;profile.level=routes.resolve(profile.sourceLevel)}
  }
- const grammar=root.GrammarCatalog;
  if(!root.DigiBordArchiveReview)grammar.project(catalog,ContentRuntime,routes);
+ }
  const teacherFamilies=()=>catalog.families.filter(f=>root.DigiBordArchiveReview||!grammar.sourceFamilies.includes(f.id));
  const topicLabel=id=>grammar.label(id,catalog.families.flatMap(f=>f.topics).find(t=>t.id===id)?.label);
  let externalSpec=null,editing=null,moreOpen=false,guidanceOpen=false,selectionName=null,choosingTopic=false;

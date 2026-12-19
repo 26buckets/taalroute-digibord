@@ -2,7 +2,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('n
 const root=path.resolve(__dirname,'..');
 (async()=>{const browser=await chromium.launch({channel:'chrome',headless:true});const report={cards:[],screens:[],errors:[]};try{
  const p=await browser.newPage({viewport:{width:1440,height:900},reducedMotion:'reduce'});p.on('pageerror',e=>report.errors.push(e.message));
- await p.goto(process.env.LIVE_URL||'file://'+path.join(root,process.env.BUILD_SMOKE?'dist':'','index.html'));await p.waitForFunction(()=>window.ContentUI&&window.E1Release);
+ await p.goto(process.env.LIVE_URL||'file://'+path.join(root,process.env.BUILD_SMOKE?'dist':'','index.html'));await p.evaluate(async()=>{if(window.PlayLoader){await PlayLoader.ready;if(!window.ContentUI)await PlayLoader.lessons()}});await p.waitForFunction(()=>window.ContentUI&&window.E1Release);
  assert.equal(compare(await p.evaluate(require('../scripts/p0-card-snapshot.cjs'))).status,'PASS');
  // Exact route IDs and menu counts from the frozen source-derived manifests in both modes.
  for(const mode of [false,true])for(const route of ['ALPHA_AC','A0_A1','A1_A2','A2_B1','B1_B2','B2_C1']){

@@ -37,3 +37,12 @@
   ! Cache-Control
   Cache-Control: public, max-age=31536000, immutable
 # END VERSIONED TAALROUTE MENU
+
+/data/play/*.json
+  Cache-Control: public, max-age=31536000, immutable
+
+/data/play/core.js
+  Cache-Control: no-cache
+
+/play-loader.js
+  Cache-Control: no-cache

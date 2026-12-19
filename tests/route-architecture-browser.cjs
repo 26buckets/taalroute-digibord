@@ -5,7 +5,7 @@ const assert=require('node:assert/strict'),path=require('node:path'),fs=require(
  try{
  const page=await browser.newPage({viewport:{width:1440,height:1000},reducedMotion:'reduce'}),errors=[];
  page.on('pageerror',e=>errors.push(e.message));
- await page.goto(process.env.ACTIEF_TEST_URL||'file://'+path.join(__dirname,'..',process.env.BUILD_SMOKE?'dist':'','index.html'));
+ await page.goto(process.env.ACTIEF_TEST_URL||'file://'+path.join(__dirname,'..',process.env.BUILD_SMOKE?'dist':'','index.html'));await page.evaluate(async()=>{if(window.PlayLoader){await PlayLoader.ready;if(!window.ContentUI)await PlayLoader.lessons()}});
  assert.deepEqual(await page.locator('#levelSelect option').evaluateAll(es=>es.map(e=>e.value)),ids);
  assert.equal(await page.evaluate(()=>ContentRuntime.filterSource().length),9578);
  assert.equal(await page.evaluate(()=>ContentRuntime.filterSource().filter(i=>i.domain==='WORDS').length),2519);
@@ -39,7 +39,12 @@ const assert=require('node:assert/strict'),path=require('node:path'),fs=require(
  await page.locator('#practiceStart').click();
  await page.locator('.hdr001-menu-trigger').click();assert.equal(await page.locator('#levelSelect').innerText(),'A2 → B1');await page.keyboard.press('Escape');
  for(const width of [1440,390]){
-  await page.setViewportSize({width,height:900});await page.locator('[data-main="practice"]').click();
+  await page.setViewportSize({width,height:900});
+  if(width===390){
+   await page.goto(page.url().split('#')[0]);
+   await page.locator('#screen-play [data-practice-open]').click();
+  }else await page.locator('[data-main="practice"]').click();
+  await page.locator('#screen-practice.active').waitFor();
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
   if(process.env.SCREENSHOT_DIR){fs.mkdirSync(process.env.SCREENSHOT_DIR,{recursive:true});await page.screenshot({path:path.join(process.env.SCREENSHOT_DIR,'routes-'+width+'.png'),fullPage:true})}
  }

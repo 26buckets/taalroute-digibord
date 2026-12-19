@@ -46,7 +46,7 @@ function verifyFiles(target){
 }
 async function run(target=root,url){
  const {chromium}=require('playwright'),browser=await chromium.launch({channel:'chrome',headless:true});let report;
- try{verifyFiles(target);const page=await browser.newPage();await page.goto(url||'file://'+path.join(target,'index.html'));await page.waitForFunction(()=>window.ContentRuntime&&window.E1Release);const actual=await page.evaluate(require('./p0-card-snapshot.cjs'));report=compare(actual);
+ try{verifyFiles(target);const page=await browser.newPage();await page.goto(url||'file://'+path.join(target,'index.html'));await page.evaluate(async()=>{if(window.PlayLoader){await PlayLoader.ready;if(!window.ContentUI)await PlayLoader.lessons()}});await page.waitForFunction(()=>window.ContentRuntime&&window.E1Release);const actual=await page.evaluate(require('./p0-card-snapshot.cjs'));report=compare(actual);
  const historicalDelta=compare(actual,historical);report.changesSinceRelease=Object.fromEntries(['added','changed','moved','hidden','mediaLost','removed'].map(k=>[k,historicalDelta[k]]));
  report.changesSinceRelease.hidden.push(...report.changesSinceRelease.removed.filter(id=>historical.find(c=>c.id===id)?.family==='story'));report.changesSinceRelease.removed=report.changesSinceRelease.removed.filter(id=>!report.changesSinceRelease.hidden.includes(id));
  report.historicalCount=570;report.restoredExistingCount=restored.cards.length;report.accountedCount=570+restored.cards.length;report.activeCount=actual.length;report.retainedBlockedIds=historical.filter(c=>c.family==='story').map(c=>c.id);report.target=url||target;

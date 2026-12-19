@@ -1,5 +1,12 @@
 (function(root,factory){
  if(typeof module==='object'&&module.exports)module.exports={createContentRuntime:factory};
+ else if(root.PreparedPlay){
+  const [first,...rest]=root.PreparedPlay.entries;
+  const runtime=factory(first.bank,first.meta);
+  for(const entry of rest)runtime.registerBank(entry.bank,entry.meta);
+  if(runtime.banks().some((e,i)=>e.immutableKey!==root.PreparedPlay.entries[i].immutableKey))throw new Error('Afwijkende lesbron.');
+  root.ContentRuntime=runtime;
+ }
  else root.ContentRuntime=factory(root.GrammarReview.revise(root.DIGIBORD_CONTENT_VERT001),{familyId:'grammar',previousVersions:[root.DIGIBORD_CONTENT_VERT001,root.GrammarReview.previous(root.DIGIBORD_CONTENT_VERT001),root.GrammarReview.references(root.DIGIBORD_CONTENT_VERT001),root.GrammarReview.passive(root.DIGIBORD_CONTENT_VERT001),root.GrammarReview.existence(root.DIGIBORD_CONTENT_VERT001),root.GrammarReview.appearance(root.DIGIBORD_CONTENT_VERT001),root.GrammarReview.reporting(root.DIGIBORD_CONTENT_VERT001),root.GrammarReview.argument(root.DIGIBORD_CONTENT_VERT001),root.GrammarReview.probability(root.DIGIBORD_CONTENT_VERT001),root.GrammarReview.expectation(root.DIGIBORD_CONTENT_VERT001),root.GrammarReview.certainty(root.DIGIBORD_CONTENT_VERT001),root.GrammarReview.deliberation(root.DIGIBORD_CONTENT_VERT001),root.GrammarReview.boundary(root.DIGIBORD_CONTENT_VERT001),root.GrammarReview.past(root.DIGIBORD_CONTENT_VERT001),root.GrammarReview.message(root.DIGIBORD_CONTENT_VERT001),root.GrammarReview.inference(root.DIGIBORD_CONTENT_VERT001),root.GrammarReview.opinion(root.DIGIBORD_CONTENT_VERT001),root.GrammarReview.consequence(root.DIGIBORD_CONTENT_VERT001),root.GrammarReview.a2Basis(root.DIGIBORD_CONTENT_VERT001),root.GrammarReview.mixed(root.DIGIBORD_CONTENT_VERT001),root.GrammarReview.b1Rest(root.DIGIBORD_CONTENT_VERT001),root.GrammarReview.zullenA2(root.DIGIBORD_CONTENT_VERT001),root.GrammarReview.zullenMix(root.DIGIBORD_CONTENT_VERT001),root.GrammarReview.modalBridge(root.DIGIBORD_CONTENT_VERT001),root.GrammarReview.zoudenMix(root.DIGIBORD_CONTENT_VERT001)]});
 })(typeof globalThis!=='undefined'?globalThis:this,function(source,options){
  'use strict';
@@ -58,8 +65,8 @@
  function normalizeFilters(filters={}){
   const fields={topics:'topic',levels:'cefr_level',family_tags:'technical_tags',language_functions:'language_function',exercise_types:'exercise_type',interaction_types:'interaction_type',support_levels:'support_level',oral_or_written:'oral_or_written'};
   const f={};for(const [key,field] of Object.entries(fields)){
-   f[key]=list(filters[key]);const known=values(field);
-   if(f[key].some(x=>!known.includes(x)&&!(key==='levels'&&routes.routes.some(r=>r.id===x))))fail('BLOCKED_CONTENT_STATUS','Ongeldig '+({topics:'onderwerp',levels:'niveau',family_tags:'contentfamilietag',language_functions:'functie',exercise_types:'oefenvorm'}[key]||key)+' in contentselectie.');
+   f[key]=list(filters[key]);const known=domains.get(field);
+   if(f[key].some(x=>!known?.has(x)&&!(key==='levels'&&routes.routes.some(r=>r.id===x))))fail('BLOCKED_CONTENT_STATUS','Ongeldig '+({topics:'onderwerp',levels:'niveau',family_tags:'contentfamilietag',language_functions:'functie',exercise_types:'oefenvorm'}[key]||key)+' in contentselectie.');
   }
   f.bank_ids=list(filters.bank_ids);f.family_ids=list(filters.family_ids);f.microconstructures=list(filters.microconstructures);
   if(f.microconstructures.some(x=>typeof x!=='string'||!items().some(i=>routes.classification(i).Microconstructie===x)))fail('BLOCKED_CONTENT_STATUS','Onbekende grammaticale constructie.');
@@ -68,8 +75,9 @@
   f.productive_or_receptive=filters.productive_or_receptive??'all';f.difficulty=filters.difficulty??'all';
   if(!['all','productief','receptief'].includes(f.productive_or_receptive)||!['all','basis','midden','hoog'].includes(f.difficulty))fail('BLOCKED_SCHEMA_VERSION','Ongeldige productievorm of moeilijkheid in contentselectie.');
   if(globalThis.ReleasePolicy?.enabled){
-   const available=items().filter(i=>globalThis.ReleasePolicy.bankAllowed(itemBanks.get(i.content_item_id).bank));
-   if(f.bank_ids.some(id=>!available.some(i=>i.content_bank_id===id))||f.family_ids.some(id=>!available.some(i=>itemBanks.get(i.content_item_id).familyId===id))||f.topics.some(id=>!available.some(i=>i.topic===id)))fail('BLOCKED_CONTENT_STATUS',globalThis.ReleasePolicy.message);
+   // The release rule is per bank. Keep the topic check on the actual records.
+   const available=[...banks.values()].filter(e=>e.bank.items.length&&globalThis.ReleasePolicy.bankAllowed(e.bank));
+   if(f.bank_ids.some(id=>!available.some(e=>e.bank.bank_id===id))||f.family_ids.some(id=>!available.some(e=>e.familyId===id))||f.topics.some(id=>!available.some(e=>e.bank.items.some(i=>i.topic===id))))fail('BLOCKED_CONTENT_STATUS',globalThis.ReleasePolicy.message);
   }
   return Object.freeze(f);
  }
@@ -82,7 +90,11 @@
    (!f.family_tags.length||f.family_tags.every(t=>item.technical_tags.includes(t)))&&(!f.language_functions.length||f.language_functions.includes(item.language_function))&&(!f.exercise_types.length||f.exercise_types.includes(item.exercise_type))&&(!f.interaction_types.length||f.interaction_types.includes(item.interaction_type))&&(!f.support_levels.length||f.support_levels.includes(item.support_level))&&(!f.oral_or_written.length||f.oral_or_written.includes(item.oral_or_written))&&
    (f.productive_or_receptive==='all'||f.productive_or_receptive===item.productive_or_receptive||f.productive_or_receptive==='productief'&&item.productive_or_receptive==='productief_geleid')&&(f.difficulty==='all'||f.difficulty===item.difficulty);
  }
- function filterSource(filters={}){const f=normalizeFilters(filters);return items().filter(item=>routes.selectable(item,f.microconstructures)&&(!f.microconstructures.length||f.microconstructures.includes(routes.classification(item).Microconstructie))&&eligible(item)&&matches(item,f))}
+ function filterSource(filters={}){
+  const f=normalizeFilters(filters);
+  // Exclude unrelated topics before the expensive route classification.
+  // inTopic includes cross-listed records. Keep the original iteration order.
+  return items().filter(item=>(!f.topics.length||inTopic(item,f.topics))&&routes.selectable(item,f.microconstructures)&&(!f.microconstructures.length||f.microconstructures.includes(routes.classification(item).Microconstructie))&&eligible(item)&&matches(item,f))}
  // Catalog visibility includes guided choices; random selection still uses filterSource.
  function availableForPreparation(){return items().filter(item=>eligible(item)&&routes.selectable(item,[routes.classification(item).Microconstructie]))}
  // Suitability limits new lessons; stored sessions retain their technical playability.

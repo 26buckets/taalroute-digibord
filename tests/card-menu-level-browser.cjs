@@ -1,6 +1,6 @@
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),{chromium}=require('playwright');
 const out=process.env.LEVEL_OUTPUT||path.resolve(__dirname,'../../kaartniveau-20261109');fs.mkdirSync(out,{recursive:true});
-(async()=>{const b=await chromium.launch({channel:'chrome'});try{const p=await b.newPage({viewport:{width:1440,height:1000},reducedMotion:'reduce'}),errors=[],checks=[];p.on('pageerror',e=>errors.push(e.message));await p.goto(process.env.LIVE_URL||'http://127.0.0.1:8192');await p.waitForFunction(()=>window.ContentUI);await p.evaluate(()=>settingsPatch({sound:false,reducedMotion:true}));
+(async()=>{const b=await chromium.launch({channel:'chrome'});try{const p=await b.newPage({viewport:{width:1440,height:1000},reducedMotion:'reduce'}),errors=[],checks=[];p.on('pageerror',e=>errors.push(e.message));await p.goto(process.env.LIVE_URL||'http://127.0.0.1:8192');await p.locator('.gamecard[data-category=cards]').click();await p.waitForFunction(()=>window.ContentUI);await p.evaluate(()=>settingsPatch({sound:false,reducedMotion:true}));
 const routes=await p.evaluate(()=>DigiRoutes.routes),families=['grammar','conversation','quick'];
 for(const route of routes){
  await p.evaluate(r=>{APP.level=r.executionLevel;goScreen('cards')},route);

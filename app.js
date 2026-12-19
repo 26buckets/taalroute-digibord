@@ -106,13 +106,18 @@ $('#fullscreenBtn').onclick=async e=>{
 document.addEventListener('fullscreenchange',syncFullscreen);syncFullscreen();
 $('#settingsBtn').innerHTML=gameIcon('settings');$('#settingsBtn').onclick=openSettings;$$('[data-open-settings]').forEach(b=>b.onclick=()=>openSettings(b.dataset.settingsPage));
 function settingsContext(){const lesson=!!$('#screen-game.active')&&!!APP.last,session=lesson?globalThis.ContentRuntime?.activeSession():null;return {lesson,board:lesson&&APP.last.type==='board',mode:currentMode(),route:session?.display_routes?.length===1?DigiRoutes.label(session.display_routes[0]):routeLabel()}}
-window.addEventListener('message',e=>{
+window.addEventListener('message',async e=>{
  if(e.source!==$('#settingsOverlay iframe').contentWindow||e.origin!==location.origin)return;
  if(e.data?.type==='taalroute-close-settings'){closeSettings();toast('Instellingen bijgewerkt.');return}
  if(e.data?.type!=='taalroute-settings-action')return;
  if(e.data.action==='finish'&&settingsContext().lesson){closeSettings();globalThis.AppNavigation?.finish();return}
  const target={'Dobbelspellen':'dice','Kaartspellen':'cards','Grammatica en zinsbouw':'practice'}[e.data.family];
- if(e.data.action==='family'&&['practice','cards','dice'].includes(target)){const level=DigiRoutes.resolve(settingsContext().route);closeSettings();if(target==='practice')ContentUI.open({family:GrammarCatalog.familyId,level,keepLevel:true});else goScreen(target)}
+ if(e.data.action==='family'&&['practice','cards','dice'].includes(target)){
+  if(!window.ContentUI&&window.PlayLoader){
+   try{await window.PlayLoader.lessons()}catch{return toast('Oefeningen niet geladen. Probeer opnieuw.')}
+   if(!$('#settingsOverlay').classList.contains('open'))return;
+  }
+  const level=DigiRoutes.resolve(settingsContext().route);closeSettings();if(target==='practice')ContentUI.open({family:GrammarCatalog.familyId,level,keepLevel:true});else goScreen(target)}
 });
 
 function setLast(type,label,data={}){globalThis.AppNavigation?.enterGame(type,data);APP.last={type,label,data};save();updateResume()}
@@ -1172,7 +1177,10 @@ async function nextCard(direction=1){
   if(newCard)completeTurn();startCards(kind);save();
   const card=$('.game-card-motion'),shell=card.closest('.game-shell');
   shell.setAttribute('aria-busy','true');const controls=[...shell.querySelectorAll('button,select')].map(b=>[b,b.disabled]);controls.forEach(([b])=>b.disabled=true);updateUndo();
-  try{await animateCard(card,$('#contentCardDeck')||$('#cardDeck')).finished.catch(()=>{})}
+  // The next turn can be reloaded immediately after the controls unlock.
+  // Wait for this lesson's checkpoint in parallel with the card animation.
+  try{await Promise.all([animateCard(card,$('#contentCardDeck')||$('#cardDeck')).finished.catch(()=>{}),
+   kind==='content-vert001'?window.LessonUI?.flush():undefined])}
   finally{if(shell.isConnected){controls.forEach(([b,disabled])=>b.disabled=disabled);shell.removeAttribute('aria-busy')}}
  }finally{cardBusy=false;updateUndo();queueMicrotask(()=>$(direction===-1?'#previousCard':'#primaryGame')?.focus({preventScroll:true}))}
 }

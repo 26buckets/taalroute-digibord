@@ -7,7 +7,7 @@ let browser,page;
  const errors=[];
  for(const touch of [false,true]){
   page=await browser.newPage({viewport:{width:touch?390:1440,height:1000},hasTouch:touch,reducedMotion:'reduce'});page.on('pageerror',e=>errors.push(e.message));
-  await page.goto(`http://127.0.0.1:${server.address().port}/index.html`);await page.locator('[data-main=practice]').click();
+  await page.goto(`http://127.0.0.1:${server.address().port}/index.html`);await page.locator(touch?'#screen-play [data-practice-open]':'[data-main=practice]').click();await page.locator('#screen-practice.active').waitFor();
   async function activate(locator,keyboard=false){if(keyboard){await locator.focus();await locator.press(keyboard===3?'Enter':'Space')}else if(touch)await locator.tap();else await locator.click()}
   async function expectStep(step,label){
    await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));

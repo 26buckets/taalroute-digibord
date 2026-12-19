@@ -133,6 +133,11 @@
  function settingsOpened(){screenAtSettings=screen();if(!historyMoving)history.pushState({actief:'settings',returnTo:screenAtSettings},'','#/instellingen')}
  function settingsClosed(){if(location.hash==='#/instellingen'){history.replaceState({actief:screenAtSettings||screen()},'','#/'+(routes[screenAtSettings||screen()]||'spelen'))}refresh()}
  async function followRoute(id){
+  if(!root.ContentUI&&root.PlayLoader&&!['play','boards','dice','settings'].includes(id)){
+   const hash=location.hash;
+   try{await root.PlayLoader.lessons()}catch{return toast('Oefeningen niet geladen. Probeer opnieuw.')}
+   if(location.hash!==hash)return;
+  }
   historyMoving=true;
   try{
    if(document.querySelector('#settingsOverlay.open'))closeSettings();

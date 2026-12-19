@@ -32,20 +32,19 @@ html[data-app-loading] .landing:before,html[data-app-loading] .gamecard .photo{b
  }
  function ready(){
   if(ended)return;
-  if(failed||!window.AppNavigation||!window.ContentUI||!window.ContentRuntime){recover();return}
+  if(failed||!window.AppNavigation||!window.PlayLoader?.started){recover();return}
   ended=true;clearTimeout(timer);progress?.disconnect();window.removeEventListener('error',loadError,true);
   document.documentElement.removeAttribute('data-app-loading');document.getElementById('startupStatus')?.remove();document.getElementById('startupStyle')?.remove();
   try{sessionStorage.removeItem(key)}catch{/* Loading must work without session storage. */}
  }
  function loadError(event){if(event.target?.tagName==='SCRIPT'||event.target?.tagName==='LINK'&&event.target.rel==='stylesheet'||event.target===window)failed=true}
  window.addEventListener('error',loadError,true);
- document.addEventListener('DOMContentLoaded',()=>Promise.resolve(window.AppNavigation?.ready).then(ready,()=>{failed=true;recover()}),{once:true});
+ document.addEventListener('DOMContentLoaded',()=>Promise.resolve(window.PlayLoader?.ready).then(ready,()=>{failed=true;recover()}),{once:true});
  // A working slow connection is not a stalled download.
  try{progress=new PerformanceObserver(list=>{if(list.getEntries().some(entry=>['script','link'].includes(entry.initiatorType)))watch()});progress.observe({type:'resource',buffered:true})}catch{/* Keep the bounded fallback when resource timing is unavailable. */}
  watch();
 })();
 </script>
-<script src="./taalroute-menu/appearance.7b45b09d5f4ed7ae.js" data-preference-key="taalroute-actief-appearance-v1"></script>
 <link rel="icon" type="image/svg+xml" sizes="any" href="assets/brand/favicon.svg?v=0124">
 
 <link rel="stylesheet" href="app.css?v=2026-09-25.binnenkort">
@@ -61,6 +60,8 @@ html[data-app-loading] .landing:before,html[data-app-loading] .gamecard .photo{b
 <link rel="stylesheet" href="open-quiet.css?v=2026-10-05.overview">
 <link rel="stylesheet" href="./taalroute-menu/menu.3b586219f4863f56.css"><script defer src="./taalroute-menu/menu.4840e3f63dac33dd.js"></script><link rel="stylesheet" href="./taalroute-menu/header-controls.c0c8aeff602520ab.css"><script src="./taalroute-menu/menu-controls.233cf1aa7f302e42.js" data-share-app="actief"></script><script src="./taalroute-menu/header-controls.7330935581206736.js"></script><link rel="stylesheet" href="./taalroute-menu/menu-controls.29548e0911f49513.css"><meta property="og:image" content="https://actief.taalroute.nl/taalroute-menu/share-card.webp"><meta property="og:image:alt" content="Taalroute Actief"><meta name="twitter:image" content="https://actief.taalroute.nl/taalroute-menu/share-card.webp"><meta property="og:title" content="Taalroute Actief"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="app-navigation.css?v=2026-11-09"><link rel="stylesheet" href="controls.css?v=2026-11-09"></head>
 <body>
+<script>document.body.prepend(document.getElementById("startupStatus"))</script>
+<script src="./taalroute-menu/appearance.7b45b09d5f4ed7ae.js" data-preference-key="taalroute-actief-appearance-v1"></script>
 <button type="button" class="smallbtn skip-content" tabindex="0">Naar de inhoud</button>
 <div id="app">
 <header id="appHeader">
@@ -228,6 +229,7 @@ html[data-app-loading] .landing:before,html[data-app-loading] .gamecard .photo{b
 <dialog class="settings-overlay" id="settingsOverlay" aria-label="Instellingen"><iframe class="settings-frame" title="Instellingen" src="settings/index.html"></iframe></dialog>
 <div id="navigationStatus" class="sr-only" role="status" aria-atomic="true"></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div><dialog id="gameDialog" aria-labelledby="dialogTitle"><div class="dialog-head"><h2 id="dialogTitle"></h2><button id="dialogClose" aria-label="Sluiten">×</button></div><div id="dialogBody"></div></dialog>
+<template id="lessonSources">
 <script src="data/e1-release.js?v=2026-10-04.e1.r25.1"></script>
 <script src="release-policy.js?v=2026-10-02.kaartopbouw"></script>
 <script src="wording.js?v=2026-10-02.gewone-woorden"></script>
@@ -238,8 +240,8 @@ html[data-app-loading] .landing:before,html[data-app-loading] .gamecard .photo{b
 <script src="interaction-renderer-registry.js?v=content-eng001"></script>
 <script src="match-pair-contract.js?v=1.25"></script>
 <script src="data/wz-micro-audit.js?v=1.1"></script>
-<script src="route-architecture.js?v=1.1"></script>
-<script src="content-runtime.js?v=2026-10-04.saved-taxonomy"></script>
+<script src="route-architecture.js?v=keuze-20261219"></script>
+<script src="content-runtime.js?v=keuze-20261219"></script>
 <script src="grammar-catalog.js?v=2026-10-04.grammar-goals"></script>
 <script src="data/content-catalog.js?v=2026-09-24.modals.rest.4"></script>
 <script src="data/c1-between-lines.js?v=001-frozen"></script>
@@ -263,7 +265,7 @@ html[data-app-loading] .landing:before,html[data-app-loading] .gamecard .photo{b
 <script src="data/quick-lesson-cases.js?v=2026-11-06"></script>
 <script src="quick-lesson-guidance.js?v=2026-11-06"></script>
 <script src="card-presentation.js?v=2026-11-06"></script>
-<script src="app.js?v=2026-10-12.tongbrekers-audio"></script>
+<script src="app.js?v=keuze-20261219"></script>
 <script src="data/new-activities.js?v=1.25-snelvragen-1"></script>
 <script src="new-activities.js?v=2026-09-25.all-required-words"></script>
 <script src="content-bank-adapters.js?v=1.25-wz3-1"></script>
@@ -316,8 +318,11 @@ html[data-app-loading] .landing:before,html[data-app-loading] .gamecard .photo{b
 <script src="data/mr03.js?v=2026-09-23.1"></script>
 <script src="data/tussen-de-regels.js?v=2026-09-23.1"></script>
 <script src="data/conversation-review.js?v=2026-09-23.3"></script>
-<script src="content-ui.js?v=2026-10-05.overview"></script>
+<script src="content-ui.js?v=keuze-20261219"></script>
 <script src="content-overview.js?v=2026-10-05.1"></script>
 <script src="content-lessons.js?v=2026-10-04.shuffle-1"></script>
 <script src="app-navigation.js?v=2026-11-09"></script>
+</template>
+<script src="data/play/core.js?v=keuze-20261219"></script>
+<script src="play-loader.js?v=keuze-20261219"></script>
 </body></html>

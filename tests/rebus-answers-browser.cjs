@@ -3,6 +3,7 @@ const root=path.resolve(__dirname,'..'),source=require('./fixtures/p0-restored-r
 const rows=expected.filter(c=>c.record.visualRebus).map(c=>({...c,solution:solutions.get(c.id)}));assert.equal(rows.length,90);assert.ok(rows.every(c=>c.solution));
 (async()=>{const browser=await chromium.launch({channel:'chrome',headless:true}),report={status:'RUNNING',cards:[],errors:[]};try{
  const p=await browser.newPage({viewport:{width:1440,height:900},reducedMotion:'reduce'});p.on('pageerror',e=>report.errors.push(e.message));await p.goto(process.env.LIVE_URL||'file://'+path.join(root,process.env.BUILD_SMOKE?'dist':'','index.html'));
+ await p.evaluate(async()=>{if(window.PlayLoader){await PlayLoader.ready;if(!window.ContentUI)await PlayLoader.lessons()}});
  const out=process.env.EVIDENCE_DIR||path.join(root,'test-results/rebus-recovery');fs.mkdirSync(out,{recursive:true});
  for(const [width,height]of [[1440,900],[1024,768],[320,568]]){await p.setViewportSize({width,height});
  for(const row of rows){

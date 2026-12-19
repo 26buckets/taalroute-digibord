@@ -90,6 +90,7 @@ require('node:child_process').execFileSync(process.execPath,[path.join(root,'tes
 require('node:child_process').execFileSync(process.execPath,[path.join(root,'tests/snelvragen-regel-afronding.cjs')],{stdio:'inherit'});
 require('./c1-bank.cjs');
 require('./dice-texture-assets.cjs');
+require('node:child_process').execFileSync(process.execPath,[path.join(__dirname,'prepare-play.cjs'),'--check'],{stdio:'inherit'});
 fs.rmSync(dist,{recursive:true,force:true});fs.mkdirSync(dist);
 // Runtime only: historical sources, reports, tests and the archived app are not published.
 for(const name of ['taalroute-menu','assets','data','settings','zinnenbouwer','banken-manifest.json','_redirects','_headers',...fs.readdirSync(root).filter(n=>/\.(html|css|js)$/.test(n))]){

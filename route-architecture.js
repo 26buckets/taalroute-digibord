@@ -15,7 +15,11 @@
  const clean=v=>String(v??'').trim().replace(/\s+/g,'').replace(/tot|->/gi,'→').replace(/–/g,'-').toUpperCase();
  const aliases=new Map(routes.flatMap(r=>[[clean(r.id),r.id],[clean(r.label),r.id]]));
  for(const [id,values] of Object.entries({ALPHA_AC:['Alpha','Alpha A','Alpha B','Alpha C'],A0_A1:['A0'],A1_A2:['A1','A1+','A1→A1+'],A2_B1:['A2'],B1_B2:['B1'],B2_C1:['B2','C1','C1→C2','C2']}))for(const value of values)aliases.set(clean(value),id);
- const resolve=value=>aliases.get(clean(value))||REVIEW;
+ // Avoid repeating normalization for every record with the same route.
+ const common=new Map();
+ for(const key of aliases.keys())common.set(key,aliases.get(key));
+ for(const r of routes)common.set(r.label,aliases.get(clean(r.label)));
+ const resolve=value=>common.get(value)||aliases.get(clean(value))||REVIEW;
  const label=value=>routes.find(r=>r.id===resolve(value))?.label||'Route nog te bepalen';
  // Adapter for the existing engine only; never use this to classify audited WZ records.
  const executionLevel=value=>/^(Alpha [ABC]|A[012]|A1\+|[BC][12])$/.test(value)?value:routes.find(r=>r.id===resolve(value))?.executionLevel||null;
