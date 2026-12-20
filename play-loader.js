@@ -3,6 +3,23 @@
    use the original release adapters, including all historical versions. */
 (function(root){
  'use strict';
+ // Inline images remain the fallback for older browsers and offline files.
+ function watchPhotos(){
+  if(!root.IntersectionObserver||location.protocol==='file:')return;
+  const observer=new IntersectionObserver(entries=>{
+   for(const e of entries)if(e.isIntersecting){
+    e.target.removeAttribute('data-offscreen');
+    observer.unobserve(e.target);
+   }
+  },{rootMargin:'220px 0px'});
+  const photos=document.querySelectorAll('.gamecard .photo');
+  for(const photo of photos){
+   if(photo.closest('[data-category="boards"]'))continue;
+   photo.setAttribute('data-offscreen','');
+   observer.observe(photo);
+  }
+ }
+ watchPhotos();
  const source=Array.from(document.querySelector('#lessonSources').content.querySelectorAll('script[src]'));
  const urls=new Map(source.map(tag=>[tag.getAttribute('src').split('?')[0],tag.getAttribute('src')]));
  const loader=root.PlayLoader={started:false};
@@ -27,18 +44,47 @@
   '[data-dice-preparation]','[data-cardgame]','[data-activity]',
   '[data-nav-resume]','[data-menu-resume]','#resumeBtn','#collectionResume','[data-library-board]'].join(',');
  const data=new Map();
- function read(url){
-  if(!data.has(url))data.set(url,fetch(url).then(response=>{
+ function read(url,priority="auto"){
+  if(!data.has(url))data.set(url,fetch(url,{priority}).then(response=>{
    if(!response.ok)throw new Error(url);
    return response.json();
   }).catch(error=>{data.delete(url);throw error}));
   return data.get(url);
  }
  const manifest=root.PlayManifest;
+ // A hint only starts the relevant family. Never infer intent from a
+ // disabled card or download other subjects on pointer movement.
+ const preferred={boards:'quick',dice:'conversation',words:'grammar',cards:'conversation',workforms:'quick'};
  function warm(group){
+  const family=preferred[group];
+  if(!family||navigator.connection?.saveData)return;
+  read(manifest.groups[family],'high').catch(()=>{});
+ }
+ const lessonScripts=['quick-lesson-guidance.js','content-runtime.js','data/content-catalog.js','content-bank-adapters.js','lesson-storage.js',
+   'data/lesson-guidance.js','content-guidance.js','content-ui.js','content-overview.js','content-lessons.js'];
+ // Fetch before execution. The original, ordered registration still runs
+ // only after the current data and any saved session have been checked.
+ const hints=new Set();
+ function preload(keys){
+  for(const key of keys){
+   if(hints.has(key)||!urls.has(key))continue;
+   const link=document.createElement('link');
+   link.rel='preload';link.as='script';link.href=urls.get(key);
+   document.head.append(link);hints.add(key);
+  }
+ }
+ function prepareBoard(){
   if(navigator.connection?.saveData)return;
-  const files=group==='boards'?['quick','conversation']:group==='words'?['grammar','words']:['conversation','grammar'];
-  for(const name of files)read(manifest.groups[name]).catch(()=>{});
+  warm('boards');
+  // Only after entering the board picker. The next screen also offers
+  // cross-family mixes and needs the full, ordered choice index.
+  const background=()=>{
+   if(loading||root.LessonUI||!document.querySelector('#screen-boards.active'))return;
+   for(const url of [manifest.catalog,manifest.guidance,...Object.values(manifest.groups)])
+    read(url,'low').catch(()=>{});
+  };
+  if(root.requestIdleCallback)root.requestIdleCallback(background,{timeout:350});
+  else setTimeout(background,80);
  }
  // Never substitute a current item for an older revision. This test uses
  // the same bank key as the runtime. Only the runtime can validate a session.
@@ -68,15 +114,15 @@
     if(!root.ContentUI||!root.LessonUI)throw new Error('Controleer de opgeslagen les.');
     return;
    }
-   const [catalog,guidance,...sets]=await Promise.all([manifest.catalog,manifest.guidance,...Object.values(manifest.groups)].map(read));
+   preload(lessonScripts);
+   const [catalog,guidance,...sets]=await Promise.all([manifest.catalog,manifest.guidance,...Object.values(manifest.groups)].map(url=>read(url)));
    const entries=sets.flat().sort((a,b)=>a.order-b.order);
    for(const {bank} of entries)if(Object.hasOwn(root.E1Release.banks,bank.bank_id))root.E1Release.banks[bank.bank_id]=bank;
    root.PreparedPlay={catalog,entries};
    root.DIGIBORD_CONTENT_GUIDANCE=guidance;
    root.addEventListener('error',onError,true);
    try{
-    await scripts(['quick-lesson-guidance.js','content-runtime.js','data/content-catalog.js','content-bank-adapters.js','lesson-storage.js',
-     'data/lesson-guidance.js','content-guidance.js','content-ui.js','content-overview.js','content-lessons.js']);
+    await scripts(lessonScripts);
     if(!root.ContentUI||!root.LessonUI)throw new Error('Les niet beschikbaar.');
    }finally{root.removeEventListener('error',onError,true)}
   })();
@@ -86,7 +132,8 @@
  function onClick(event){
   const category=event.target.closest('[data-category]')?.dataset.category;
   if(root.LessonUI)return;
-  if(!loading&&(category==='boards'||category==='dice'))warm(category);
+  if(!loading&&category==='boards')prepareBoard();
+  else if(!loading&&category)warm(category);
   const target=event.target.closest(intent);
   if(!target||target.disabled){last++;return}
   event.preventDefault();event.stopImmediatePropagation();
@@ -114,6 +161,7 @@
     await scripts(names);
     if(!root.ContentUI||!root.ContentRuntime)throw new Error('Les niet hersteld.');
    }else{
+    preload(['app-navigation.js']);
     await scripts(opening);
     if(APP.contentSessionConfig||APP.last||!['','#/spelen','#/speelborden','#/dobbelspellen'].includes(location.hash))await lessons();
     else{

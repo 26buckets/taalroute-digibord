@@ -304,9 +304,11 @@
  let currentLayout=null,openStep='topic',chosenGoal='sentences',topicQuery='',grammarCategory='',topicIndex=null,gameChoices=new Map();
  function practiceLayout(){if(state.keepLevel)return 'topic';if(browseFamily&&!root.DigiBordArchiveReview)return 'topic';if(!root.DigiBordArchiveReview&&[grammar.familyId,...grammar.sourceFamilies].includes(state.family))return 'topic';const saved=settingsState().practiceLayout,value=recentNew&&saved==='recent'?'topic':saved;return Object.hasOwn(layoutLabels,value)?value:'topic'}
  function indexedTopics(){
-  if(!topicIndex)topicIndex=teacherFamilies().flatMap(f=>{
+  if(topicIndex)return topicIndex;
+  const available=ContentRuntime.availableForPreparation();
+  topicIndex=teacherFamilies().flatMap(f=>{
    const bankIds=new Set(ContentRuntime.banks().filter(b=>b.familyId===f.id).map(b=>b.bank.bank_id));
-   const items=ContentRuntime.availableForPreparation().filter(i=>f.id===grammar.familyId||bankIds.has(i.content_bank_id)||(root.E1Release?.reuse[i.content_item_id]||[]).some(m=>m.family_id===f.id));
+   const items=available.filter(i=>f.id===grammar.familyId||bankIds.has(i.content_bank_id)||(root.E1Release?.reuse[i.content_item_id]||[]).some(m=>m.family_id===f.id));
    return f.topics.filter(t=>f.id===grammar.familyId||!isMix(t)).map(t=>({family:f,topic:t,rows:items.filter(i=>ContentRuntime.inTopic(i,t.sourceTopics||[t.id])&&(t.familyTags||[]).every(tag=>i.technical_tags.includes(tag)))})).filter(e=>e.rows.length);
   });
   return topicIndex;
@@ -370,15 +372,28 @@
   }catch{if(mount.isConnected)mount.innerHTML='<p role="alert">Je eerdere lessen konden niet worden geladen. Probeer het opnieuw via Mijn lessen.</p>'}
  }
  function renderFamilyNav(){return root.DigiBordArchiveReview?'':`<nav class="practice-family-nav" aria-label="Kies inhoud">${teacherFamilies().filter(f=>indexedTopics().some(e=>e.family.id===f.id)).map(f=>`<button type="button" class="smallbtn" data-browse-family="${esc(f.id)}" aria-pressed="${browseFamily===f.id||!browseFamily&&!!grammarCategory&&f.id===grammar.familyId}" ${state.keepLevel&&!indexedTopics().some(e=>e.family.id===f.id&&topicLevels(e).includes(state.level))?'disabled':''}>${icon(familyIcons[f.id]||'notebook')}${esc(f.label)}</button>`).join('')}</nav>`}
- function renderStartMixes(){if(state.keepLevel||root.DigiBordArchiveReview||!root.ContentOverview)return '';return `<details class="practice-startmixes"><summary>${icon('shuffle')}Aanbevolen startmixen per niveau</summary><p>Kies een voorstel met een vaste combinatie van onderwerpen. Daarna kun je de spelvorm en tijd aanpassen.</p><div class="practice-mix-grid">${routes.routes.map(r=>{const mix=root.ContentOverview.startMix(r.id);return mix?`<article class="practice-mix-card"><span class="mix-art" aria-hidden="true">${icon('shuffle')}</span><p>${esc(r.label)}</p><h3>${esc(mix.title)}</h3><ul>${mix.entries.map(e=>`<li>${esc(root.ContentOverview.title(e))}</li>`).join('')}</ul><p>Ongeveer ${mix.count} opdrachten · ${Math.round(mix.duration/60)} minuten</p><p class="practice-note">Mogelijke oefeningen: ${mix.kinds.map(esc).join(' · ')}</p><button type="button" class="smallbtn" data-startmix="${r.id}">Zet deze mix klaar</button></article>`:''}).join('')}</div><p class="practice-note">Voor Alpha A–C is nog geen passende startmix beschikbaar.</p></details>`}
+ function renderStartMixes(){if(state.keepLevel||root.DigiBordArchiveReview||!root.ContentOverview)return '';return `<details class="practice-startmixes"><summary>${icon('shuffle')}Aanbevolen startmixen per niveau</summary><p>Kies een voorstel met een vaste combinatie van onderwerpen. Daarna kun je de spelvorm en tijd aanpassen.</p><div class="practice-mix-grid"></div><p class="practice-note">Voor Alpha A–C is nog geen passende startmix beschikbaar.</p></details>`}
+ function bindStartMixes(mount){
+  const panel=mount.querySelector('.practice-startmixes');
+  if(!panel)return;
+  panel.addEventListener('toggle',()=>{
+   const grid=panel.querySelector('.practice-mix-grid');
+   if(!panel.open||!panel.isConnected||grid.childElementCount)return;
+   grid.innerHTML=`${routes.routes.map(r=>{const mix=root.ContentOverview.startMix(r.id);return mix?`<article class="practice-mix-card"><span class="mix-art" aria-hidden="true">${icon('shuffle')}</span><p>${esc(r.label)}</p><h3>${esc(mix.title)}</h3><ul>${mix.entries.map(e=>`<li>${esc(root.ContentOverview.title(e))}</li>`).join('')}</ul><p>Ongeveer ${mix.count} opdrachten · ${Math.round(mix.duration/60)} minuten</p><p class="practice-note">Mogelijke oefeningen: ${mix.kinds.map(esc).join(' · ')}</p><button type="button" class="smallbtn" data-startmix="${r.id}">Zet deze mix klaar</button></article>`:''}).join('')}`;
+   grid.querySelectorAll('[data-startmix]').forEach(button=>button.onclick=()=>{
+    try{root.ContentOverview.useMix(button.dataset.startmix)}catch(error){toast(error.message)}
+   });
+  });
+ }
  function bindEntrances(mount){
   mount.querySelectorAll('[data-browse-family]').forEach(button=>button.onclick=()=>{browseFamily=button.dataset.browseFamily;choosingTopic=true;grammarCategory='';topicQuery='';externalSpec=null;editing=null;selectionName=null;seedOverride=null;openStep='topic';renderPage();focusStep()});
-  mount.querySelectorAll('[data-startmix]').forEach(button=>button.onclick=()=>{try{root.ContentOverview.useMix(button.dataset.startmix)}catch(error){toast(error.message)}});
+  bindStartMixes(mount);
  }
  let resourcesOpen=false;
- function renderPage(){
+ function renderPage(initialStep){
   const mount=$('#contentPracticeApp');if(!mount)return;
   const layout=practiceLayout();if(layout!==currentLayout){currentLayout=layout;openStep=stepOrder()[0];topicQuery='';if(layout==='goal'){const entry=indexedTopics().find(e=>e.family.id===state.family&&e.topic.id===state.topic);chosenGoal=goals.find(g=>entry&&g.includes(entry))?.id||'sentences'}}
+  if(initialStep==='level')openStep='level';
   const intro=$('#screen-practice .navigation-intro');if(intro){intro.textContent=isExample()?'Start de voorbeeldles of kies zelf een onderwerp en niveau.':!simpleStart()?'Kies een onderwerp, niveau en spelvorm voor je les.':state.keepLevel?'Kies een onderwerp op '+levelLabel(state.level)+'. Start daarna je les. Extra keuzes staan bij Meer opties.':'Kies een onderwerp en niveau. Klik daarna op Start les.';intro.toggleAttribute('data-card-menu-level',state.keepLevel)}
   $('#screen-practice').classList.remove('practice-pilot');
   if(currentLayout==='recent'){mount.innerHTML=`${renderFamilyNav()}${renderStartMixes()}<section class="practice-panel"><h2>Eerder gebruikt</h2><div id="practiceRecent" aria-live="polite">Lessen laden…</div><div class="lesson-actions"><button class="primary" id="practiceNew">Nieuwe les</button><button class="smallbtn" id="practiceAllLessons">Mijn lessen</button></div></section><div class="practice-librarybar">${overview()}</div>`;$('#practiceAllLessons').onclick=()=>document.querySelector('[data-main=lessons]').click();$('#practiceNew').onclick=()=>{openStep='topic';renderPageWithTopic()};bindOverview();bindEntrances(mount);renderRecent($('#practiceRecent'));return}
@@ -496,9 +511,9 @@
   // A source route is not an ERK level. Higher levels stay unavailable instead of silently becoming A1.
   const level=routes.resolve(APP.level);
   setState({family:'quick',topic:root.E1Release?'vertel':'quick-answer',level,profile:'',subtopic:'all',focus:'all',production:'all',difficulty:'all',duration:600,organization:currentMode(),engine:'BOARD',variant:board},{render:false});
-  open({engine:'BOARD',variant:board});openStep='level';renderPage();focusStep();
+  open({engine:'BOARD',variant:board},'level');focusStep();
  }
- function open(preset={}){
+ function open(preset={},initialStep){
   choosingTopic=false;
   browseFamily='';grammarCategory='';
   state.keepLevel=!!preset.keepLevel;
@@ -509,7 +524,7 @@
   if(state.keepLevel&&!preset.topic&&!topic()?.levels.includes(state.level)){const next=family()?.topics.find(t=>t.levels.includes(state.level));if(next)setState({topic:next.id},{render:false})}
   if(!state.engine&&!root.DigiBordArchiveReview)state.engine='CARDS';
   if(preset.engine){const e=engines().find(x=>x.id===preset.engine);state.engine=e?.id||null;state.variant=preset.variant&&e?.variants.some(v=>v.id===preset.variant)?preset.variant:e?.variants[0]?.id||null}
-  if(!isExample()||preset.topic||preset.level||preset.engine)persist();goScreen('practice');renderPage();return {...state};
+  if(!isExample()||preset.topic||preset.level||preset.engine)persist();goScreen('practice');renderPage(initialStep);return {...state};
  }
  document.querySelector('[data-main="practice"]')?.addEventListener('click',()=>{recentNew=false;currentLayout=null;renderPage()});
  document.addEventListener('click',e=>{

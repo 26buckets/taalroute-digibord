@@ -18,7 +18,7 @@
     "tests/header-actions.cjs": "2ff41a37604aef410e2ca2e3bd38259ed60775b7d677f3db11944ac2e8992859",
     "taalroute-menu/studio.svg": "56a167248fb18e934b74be11e1481bfc25148e3867530eae6beddef679d872c3",
     "settings/index.html": "a67a10dfda101c4953458a9f3593a08351bd44fd5251b60111faf7299328a612",
-    "index.html": "058b2c457bb6324143b9c45204a74365ff9fd54501ff8a35443154e4687bd429",
+    "index.html": "05c01b41e4c15846bb0fe6b77fa9a2e2502029a94f8eb41bd60bd4f90c9a62ff",
     "taalroute-menu/appearance.js": "7b45b09d5f4ed7ae637437588a9b33d6e633136f316fdc8e00ba577f00a7ce95",
     "taalroute-menu/menu-controls.js": "61c11924977129e4ecc09861db48778b708f78bfe75b78725e7a1fad2828e399",
     "taalroute-menu/menu-controls.css": "29548e0911f49513a3ac10eec4a56cd8d306037d8cbdcf057f0f099f47d6a050",
@@ -203,5 +203,9 @@
     "published": true,
     "sourceCommit": "c6efe653ce10ba3d0bce3246e91dad0d45ef677c",
     "liveVersion": "73a55f12-51f2-4eed-984c-197e67b41a0b"
+  },
+  "gamePicker20261220": {
+    "layout": "frozen",
+    "record": "docs/spelkeuze-20261220/approval.json"
   }
 }

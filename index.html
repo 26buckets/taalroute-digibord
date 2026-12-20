@@ -3,7 +3,7 @@
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Taalroute Actief V01.25</title><link rel="apple-touch-icon" sizes="180x180" href="/assets/beginscherm/actief-180.png"><link rel="manifest" href="/assets/beginscherm/actief.webmanifest"><meta name="apple-mobile-web-app-title" content="Actief">
 <style id="startupStyle">
 html[data-app-loading] body>:not(#startupStatus):not(script){visibility:hidden}
-/* Decorative photos must not compete with the files needed to start the lesson. */
+/* Only the main image is preloaded. */
 html[data-app-loading] .landing:before,html[data-app-loading] .gamecard .photo{background-image:none!important}
 #startupStatus{position:fixed;inset:0;z-index:99999;display:grid;place-content:center;padding:24px;background:#fff;color:#173752;font:400 20px/1.5 Arial,sans-serif;text-align:center}
 #startupStatus p{max-width:32em;margin:0 0 16px}#startupStatus button{justify-self:center;border:1px solid #b8cddd;border-radius:0;background:#fff;color:#173752;padding:12px 18px;font:inherit;min-height:48px;cursor:pointer}#startupStatus button:focus-visible{outline:3px solid #126ab3;outline-offset:3px}
@@ -47,7 +47,7 @@ html[data-app-loading] .landing:before,html[data-app-loading] .gamecard .photo{b
 </script>
 <link rel="icon" type="image/svg+xml" sizes="any" href="assets/brand/favicon.svg?v=0124">
 
-<link rel="stylesheet" href="app.css?v=2026-09-25.binnenkort">
+<link rel="stylesheet" href="app.css?v=keuze-20261220">
 <link rel="stylesheet" href="kaartenkast.css">
 <link rel="stylesheet" href="taalworp-table.css?v=0124">
 <link rel="stylesheet" href="card-table.css?v=1.25-tongue-large-1">
@@ -62,6 +62,7 @@ html[data-app-loading] .landing:before,html[data-app-loading] .gamecard .photo{b
 <body>
 <script>document.body.prepend(document.getElementById("startupStatus"))</script>
 <script src="./taalroute-menu/appearance.7b45b09d5f4ed7ae.js" data-preference-key="taalroute-actief-appearance-v1"></script>
+<link rel="preload" as="image" href="assets/landing/web/speelborden.7abd9ceec915.webp" fetchpriority="high">
 <button type="button" class="smallbtn skip-content" tabindex="0">Naar de inhoud</button>
 <div id="app">
 <header id="appHeader">
@@ -164,8 +165,8 @@ html[data-app-loading] .landing:before,html[data-app-loading] .gamecard .photo{b
 <section class="screen category" id="screen-boards">
   <div class="category-head"><div><h1>Speelborden</h1><p>Kies een wereld. Volg de route, gooi de dobbelsteen en maak samen taal.</p></div><div class="category-head-actions"><button class="smallbtn" data-practice-engine="BOARD">Kies inhoud voor speelbord</button><button class="smallbtn" data-home>← Kies je spel</button></div></div>
   <div class="tiles">
-    <button class="tile" data-board="rotterdam"><div class="tile-img" style="background-image:url('assets/boards/rotterdam.png')"></div><div class="tile-body"><span class="status">Kies eerst je les · 52 posities</span><h3>Rotterdam</h3><p>Volg de gekleurde weg over beide bruggen of neem de watertaxi.</p></div></button>
-    <button class="tile" data-board="zwolle"><div class="tile-img" style="background-image:url('assets/boards/zwolle-speelweg-v6.png')"></div><div class="tile-body"><span class="status">Kies eerst je les · 42 posities</span><h3>Zwolle</h3><p>Volg de gekleurde weg door de stadspoort en de tunnel. Via het houten bruggetje loop je naar de finish.</p></div></button>
+    <button class="tile" data-board="rotterdam"><div class="tile-img" style="background-image:url('assets/boards/web/rotterdam-640.29ec988f9494aace.webp');background-image:image-set(url('assets/boards/web/rotterdam-640.29ec988f9494aace.webp') 1x,url('assets/boards/web/rotterdam-1024.b0b5ca9592e94c22.webp') 2x)"></div><div class="tile-body"><span class="status">Kies eerst je les · 52 posities</span><h3>Rotterdam</h3><p>Volg de gekleurde weg over beide bruggen of neem de watertaxi.</p></div></button>
+    <button class="tile" data-board="zwolle"><div class="tile-img" style="background-image:url('assets/boards/web/zwolle-speelweg-v6-640.1ec51e045282b42e.webp');background-image:image-set(url('assets/boards/web/zwolle-speelweg-v6-640.1ec51e045282b42e.webp') 1x,url('assets/boards/web/zwolle-speelweg-v6-1024.b146b13d2fba68e7.webp') 2x)"></div><div class="tile-body"><span class="status">Kies eerst je les · 42 posities</span><h3>Zwolle</h3><p>Volg de gekleurde weg door de stadspoort en de tunnel. Via het houten bruggetje loop je naar de finish.</p></div></button>
   </div>
 </section>
 
@@ -318,11 +319,11 @@ html[data-app-loading] .landing:before,html[data-app-loading] .gamecard .photo{b
 <script src="data/mr03.js?v=2026-09-23.1"></script>
 <script src="data/tussen-de-regels.js?v=2026-09-23.1"></script>
 <script src="data/conversation-review.js?v=2026-09-23.3"></script>
-<script src="content-ui.js?v=keuze-20261219"></script>
+<script src="content-ui.js?v=keuze-20261220"></script>
 <script src="content-overview.js?v=2026-10-05.1"></script>
 <script src="content-lessons.js?v=2026-10-04.shuffle-1"></script>
 <script src="app-navigation.js?v=2026-11-09"></script>
 </template>
 <script src="data/play/core.js?v=keuze-20261219"></script>
-<script src="play-loader.js?v=keuze-20261219"></script>
+<script src="play-loader.js?v=keuze-20261220"></script>
 </body></html>

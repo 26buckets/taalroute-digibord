@@ -1,0 +1,64 @@
+{
+  "approvedBy": "Nico",
+  "request": "Ja, voer alle acht fasen door bij Actief. Behoud alle functies en de bestaande vormgeving. Controleer alles lokaal, zet het online en zet het daarna weer vast. Meet de werkelijke winst op mobiel en desktop meerdere keren.",
+  "baseline": {
+    "app": "actief",
+    "repo": "taalroute-digibord",
+    "source": "c6efe653ce10ba3d0bce3246e91dad0d45ef677c",
+    "version": "73a55f12-51f2-4eed-984c-197e67b41a0b",
+    "head": "3dc194175505e559eb68c3c0d4c3f49fc757c292",
+    "branch": "main"
+  },
+  "files": {
+    "assets/boards/web/rotterdam-1024.b0b5ca9592e94c22.webp": "b0b5ca9592e94c22f55ff96d8590e4cacf738402e83744a39d7ffe426f42475d",
+    "assets/boards/web/rotterdam-640.29ec988f9494aace.webp": "29ec988f9494aace25b4d50e8631571e7ae9b90b1cb08bf8e3fd25e4849bfdc0",
+    "assets/boards/web/zwolle-speelweg-v6-1024.b146b13d2fba68e7.webp": "b146b13d2fba68e78432ff25546b3b9c07ae058c068a76af4ec90d6e5bb4a0c7",
+    "assets/boards/web/zwolle-speelweg-v6-640.1ec51e045282b42e.webp": "1ec51e045282b42e76924df1de9c5b5249ea631d83f9bd10fbda1008bcbbf808",
+    "scripts/board-previews.sh": "65395637cc3631c28ead3d42743f956bfcab2afe65e1547666680e159468b681",
+    "tests/light-opening.mjs": "93e4482d2cff07720024f26349703c040e709cd43270a6898b449a1801851a33",
+    "_headers": "cf95d145927f799de360a402c965f0b3472eef2878826baa8074676e45144630",
+    "app.css": "d758bf20f6833518954dc236072b1d8186bd50889e83c8bfcdf598bfd4f46483",
+    "content-ui.js": "b9cd2e49db31226e6648da724b6502b69b11fa104c392a17360a1507fa102b4b",
+    "index.html": "05c01b41e4c15846bb0fe6b77fa9a2e2502029a94f8eb41bd60bd4f90c9a62ff",
+    "play-loader.js": "35da0bedacfbc47b551e6261e0d02ef7f05ba3ca1d12aa50a8166416a4c9261f"
+  },
+  "tests": {
+    "lint": "0",
+    "types": "0",
+    "test:p0": "0",
+    "test:publication": "0",
+    "test:card-menu:browser": "0",
+    "test:rebuses:browser": "0",
+    "startup-chromium": "0",
+    "test": "0",
+    "test:p0:browser": "0",
+    "test:navigation:browser": "0",
+    "test:activities": "0",
+    "test:zinnenbouwer": "0",
+    "startup-webkit": "0",
+    "test:tongue:browser": "0",
+    "test:routes": "0",
+    "test:banks:browser": "0",
+    "test:practice:browser": "0",
+    "startup-firefox": "0",
+    "test:release:browser": "0",
+    "build": "0",
+    "smoke": "0"
+  },
+  "layout": "frozen",
+  "browsers": [
+    "chromium",
+    "firefox",
+    "webkit"
+  ],
+  "widths": [
+    390,
+    1440
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "scope": "Snellere start, kleine voorbeelden van beide speelborden, eenmalige opbouw van de leskeuze, uitgestelde startmixen en gericht vooruitladen. Oorspronkelijke borden, lessen, functies en vormgeving behouden.",
+  "restoreFreezeAfterPublication": true
+}
