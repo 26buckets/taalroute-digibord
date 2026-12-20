@@ -1,0 +1,42 @@
+{
+  "sourceCommit": "3ca2ed0285a9ebfc2b2c2776deef9fde4e9275c2",
+  "version": "dab8b96a-620b-4511-8357-5b9b7e1abdc2",
+  "checks": {
+    "lint": "0",
+    "types": "0",
+    "test:p0": "0",
+    "test:publication": "0",
+    "test:card-menu:browser": "0",
+    "test:rebuses:browser": "0",
+    "startup-chromium": "0",
+    "test": "0",
+    "test:p0:browser": "0",
+    "test:navigation:browser": "0",
+    "test:activities": "0",
+    "test:zinnenbouwer": "0",
+    "startup-webkit": "0",
+    "test:tongue:browser": "0",
+    "test:routes": "0",
+    "test:banks:browser": "0",
+    "test:practice:browser": "0",
+    "startup-firefox": "0",
+    "test:release:browser": "0",
+    "build": "0",
+    "smoke": "0"
+  },
+  "liveFiles": [
+    "assets/boards/web/rotterdam-1024.b0b5ca9592e94c22.webp",
+    "assets/boards/web/rotterdam-640.29ec988f9494aace.webp",
+    "assets/boards/web/zwolle-speelweg-v6-1024.b146b13d2fba68e7.webp",
+    "assets/boards/web/zwolle-speelweg-v6-640.1ec51e045282b42e.webp",
+    "app.css",
+    "content-ui.js",
+    "index.html",
+    "play-loader.js"
+  ],
+  "frozen": true,
+  "scope": "Snellere start, kleine voorbeelden van beide speelborden, eenmalige opbouw van de leskeuze, uitgestelde startmixen en gericht vooruitladen. Oorspronkelijke borden, lessen, functies en vormgeving behouden.",
+  "tasks": 11338,
+  "historicVersions": 67,
+  "assets": 1523
+}

@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "frozen": false,
+  "frozen": true,
   "version": "1.25.0",
   "approvedCommit": "e4b6431968a683e9a3d4c7153fed5e91c86e9995",
   "approvedTag": "v1.25.0-approved-20261016",
   "cloudflareDeployment": "184e28ad-34e7-4c57-b9ff-b166de4d0c10",
   "manifest": "publication/frozen-v01.25-release.json",
   "manifestSha256": "6c1c084e370928125c1f3e7271abc7cae979bbf6e635cfa0f69ec5dd28637c7d",
-  "decision": "Ja, voer alle acht fasen door bij Actief. Behoud alle functies en de bestaande vormgeving. Controleer alles lokaal, zet het online en zet het daarna weer vast. Meet de werkelijke winst op mobiel en desktop meerdere keren.",
+  "decision": "Lichtere spelkeuze en lesgegevens online gecontroleerd. Publicatie opnieuw vastgezet.",
   "releaseDecision": "publication/header-20261022.json",
   "headerSourceCommit": "69fe09b6040d6a7feab9c41aa576cad2b79f43cc",
   "headerLiveVersion": "9d21274b-b3cc-428b-9253-eb8a9ae61dbb",
-  "currentApprovedCommit": "c6efe653ce10ba3d0bce3246e91dad0d45ef677c",
-  "currentCloudflareDeployment": "73a55f12-51f2-4eed-984c-197e67b41a0b",
-  "liveReview": "docs/laadwinst-20261219/live.json",
+  "currentApprovedCommit": "3ca2ed0285a9ebfc2b2c2776deef9fde4e9275c2",
+  "currentCloudflareDeployment": "dab8b96a-620b-4511-8357-5b9b7e1abdc2",
+  "liveReview": "docs/spelkeuze-20261220/live.json",
   "inlineHeader20261110": {
     "request": "Ja, dit is wat ik bedoel. Trek deze header nu door naar alle Taalroute-apps, met de appnaam altijd naast het logo en alle knoppen vierkant. zet alles online",
     "record": "docs/header-inline-20261110/approval.json",
@@ -68,6 +68,6 @@
   "gamePicker20261220": {
     "record": "docs/spelkeuze-20261220/approval.json",
     "restoreFreezeAfterPublication": true,
-    "completed": false
+    "completed": true
   }
 }

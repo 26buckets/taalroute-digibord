@@ -206,6 +206,9 @@
   },
   "gamePicker20261220": {
     "layout": "frozen",
-    "record": "docs/spelkeuze-20261220/approval.json"
+    "record": "docs/spelkeuze-20261220/approval.json",
+    "published": true,
+    "sourceCommit": "3ca2ed0285a9ebfc2b2c2776deef9fde4e9275c2",
+    "liveVersion": "dab8b96a-620b-4511-8357-5b9b7e1abdc2"
   }
 }
