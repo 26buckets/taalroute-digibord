@@ -214,7 +214,7 @@
   "softEditorialMenu20261225": {
     "request": "Ja, voer de rechtervariant overal door, ook bij de vastgezette onderdelen en het linker appmenu. Behoud alle functies en de headerindeling. Controleer mobiel en desktop in licht en donker, zet het online en zet het daarna weer vast.",
     "source": "8968d564fbf46198b23986bfe710fe2e130e10ad",
-    "version": "dab8b96a-620b-4511-8357-5b9b7e1abdc2",
+    "version": "7c7003d7-7ec1-451e-9660-44a5d021cb79",
     "layout": "frozen",
     "radii": {
       "icon": 4,
@@ -222,6 +222,9 @@
       "button": 6,
       "panel": 8
     },
-    "scope": "Menuhoeken. Headerindeling en functies blijven vastgezet."
+    "scope": "Menuhoeken. Headerindeling en functies blijven vastgezet.",
+    "published": true,
+    "sourceCommit": "deb6e8bffc89cb1ad5343a097ec9db59dba9f008",
+    "checks": 4
   }
 }
