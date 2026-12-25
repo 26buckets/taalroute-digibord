@@ -17,11 +17,11 @@
     "tests/tongbrekers-browser.cjs": "06ade78cdf650ad4728cb58f1ec15107e4ad4103fb4b61f4e190c241f8394455",
     "tests/header-actions.cjs": "2ff41a37604aef410e2ca2e3bd38259ed60775b7d677f3db11944ac2e8992859",
     "taalroute-menu/studio.svg": "56a167248fb18e934b74be11e1481bfc25148e3867530eae6beddef679d872c3",
-    "settings/index.html": "a67a10dfda101c4953458a9f3593a08351bd44fd5251b60111faf7299328a612",
-    "index.html": "05c01b41e4c15846bb0fe6b77fa9a2e2502029a94f8eb41bd60bd4f90c9a62ff",
+    "settings/index.html": "74dedd03852ec75b0a276522e459dcc94705c822e6474b2ac181caabc92d1711",
+    "index.html": "47c4282b7e35819a05e1a2bfab4c5b5730cfa71d767bb3adcab3c22c95067c6b",
     "taalroute-menu/appearance.js": "7b45b09d5f4ed7ae637437588a9b33d6e633136f316fdc8e00ba577f00a7ce95",
-    "taalroute-menu/menu-controls.js": "61c11924977129e4ecc09861db48778b708f78bfe75b78725e7a1fad2828e399",
-    "taalroute-menu/menu-controls.css": "29548e0911f49513a3ac10eec4a56cd8d306037d8cbdcf057f0f099f47d6a050",
+    "taalroute-menu/menu-controls.js": "8b98a8ec071a16e0933818326b5ab903cfca4769392482ea7224b95ae1a572e1",
+    "taalroute-menu/menu-controls.css": "9c292b2390540dfcf7931d42b4a8d222ac81fca96686eb8ec1331274ea550e84",
     "dist/taalroute-menu/appearance.js": "7b45b09d5f4ed7ae637437588a9b33d6e633136f316fdc8e00ba577f00a7ce95",
     "dist/taalroute-menu/menu-controls.js": "61c11924977129e4ecc09861db48778b708f78bfe75b78725e7a1fad2828e399",
     "dist/taalroute-menu/menu-controls.css": "29548e0911f49513a3ac10eec4a56cd8d306037d8cbdcf057f0f099f47d6a050",
@@ -32,7 +32,7 @@
   "approval": "Nico, 22 oktober 2026: Zorg dat het overal zo is, inclusief Actief en Spreektijd. Headerindeling daarna vastzetten; verdere wijzigingen alleen na mijn toestemming.",
   "approvedSourceCommit": "9994d9c1f7159af8412b4f7e846b8e54559eb350",
   "liveVersion": "3d480065-6593-49a7-b178-c2170abfd940",
-  "futureChangesRequire": "Nieuwe expliciete toestemming van Nico vóór iedere wijziging aan de headerindeling.",
+  "futureChangesRequire": "Nieuwe expliciete toestemming van Nico v\u00f3\u00f3r iedere wijziging aan de headerindeling.",
   "studioMenuAddition": {
     "date": "2026-10-22",
     "approvedBy": "Nico",
@@ -49,7 +49,7 @@
   },
   "menuAfwerking20261024": {
     "authorization": "Nico: Trek die laatste verschillen gelijk: dubbele labels bij Klankstudio weg, iconen bij Actief kleiner en het theatericoon goed zichtbaar in donker. Controleer ook mobiel en zet het online, met behoud van alle functies.",
-    "scope": "Bestaande menu-iconen zijn 19 × 19 pixels; klikgebieden blijven minimaal 44 pixels. De niveaukeuze krijgt voldoende breedte op mobiel. Alle routes, inhoud, media en lokale opslag blijven behouden.",
+    "scope": "Bestaande menu-iconen zijn 19 \u00d7 19 pixels; klikgebieden blijven minimaal 44 pixels. De niveaukeuze krijgt voldoende breedte op mobiel. Alle routes, inhoud, media en lokale opslag blijven behouden.",
     "baseCommit": "39b9d02ecf7e8c1bb9cfbe65f6ec90f47d507bd1",
     "status": "published-verified-frozen",
     "record": "MENU-AFWERKING-20261024.md",
@@ -83,7 +83,7 @@
   },
   "klinkAppMenu20261024": {
     "approvedBy": "Nico",
-    "request": "Ook KLINK in alle appmenu’s toevoegen",
+    "request": "Ook KLINK in alle appmenu\u2019s toevoegen",
     "headerPreserved": true,
     "evidence": "KLINK-APPMENU-20261024.json"
   },
@@ -210,5 +210,18 @@
     "published": true,
     "sourceCommit": "3ca2ed0285a9ebfc2b2c2776deef9fde4e9275c2",
     "liveVersion": "dab8b96a-620b-4511-8357-5b9b7e1abdc2"
+  },
+  "softEditorialMenu20261225": {
+    "request": "Ja, voer de rechtervariant overal door, ook bij de vastgezette onderdelen en het linker appmenu. Behoud alle functies en de headerindeling. Controleer mobiel en desktop in licht en donker, zet het online en zet het daarna weer vast.",
+    "source": "8968d564fbf46198b23986bfe710fe2e130e10ad",
+    "version": "dab8b96a-620b-4511-8357-5b9b7e1abdc2",
+    "layout": "frozen",
+    "radii": {
+      "icon": 4,
+      "row": 4,
+      "button": 6,
+      "panel": 8
+    },
+    "scope": "Menuhoeken. Headerindeling en functies blijven vastgezet."
   }
 }

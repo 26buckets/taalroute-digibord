@@ -15,9 +15,9 @@
     "bytes": 16724
   },
   "menu-controls.css": {
-    "file": "menu-controls.29548e0911f49513.css",
-    "sha256": "29548e0911f49513a3ac10eec4a56cd8d306037d8cbdcf057f0f099f47d6a050",
-    "bytes": 24427
+    "file": "menu-controls.9c292b2390540dfc.css",
+    "sha256": "9c292b2390540dfcf7931d42b4a8d222ac81fca96686eb8ec1331274ea550e84",
+    "bytes": 25207
   },
   "share-controls.js": {
     "file": "share-controls.15057ff2c8df707f.js",
@@ -25,8 +25,8 @@
     "bytes": 9004
   },
   "menu-controls.js": {
-    "file": "menu-controls.233cf1aa7f302e42.js",
-    "sha256": "233cf1aa7f302e428b0de1cf7115c0c03c14cac31ab83a6828a532f5c4eafc4e",
+    "file": "menu-controls.4842c4929b3b9a4d.js",
+    "sha256": "4842c4929b3b9a4d298adb9bdf593269220ebf5ce8e7f3770dd105c8a32f9886",
     "bytes": 9294
   },
   "menu.css": {
